@@ -1,145 +1,191 @@
-# 👋 Hi, I am Barış Kaplan
+<div align="center">
 
-**AI and Machine Learning Engineer | M.Sc. Data Science student at Hamburg University of Technology (TUHH)**
+<a href="https://github.com/Baris000-eng"><img alt="Open the English version" src="https://img.shields.io/badge/English-8B949E?style=for-the-badge" height="36"></a>
+&nbsp;
+<a href="https://github.com/Baris000-eng/Baris000-eng/blob/main/README.de.md"><img alt="Deutsch (ausgewählt)" src="https://img.shields.io/badge/✓_Deutsch-1F6FEB?style=for-the-badge" height="36"></a>
 
-I turn ideas into working AI solutions and help people use them with confidence.
+</div>
 
-Before my master's degree, I worked full-time as an engineer for two years. At **Huawei Technologies** (17 months), I developed AI solutions and proofs of concept for customers in Türkiye and abroad. I was involved from the first conversation about their needs to data preparation, model training, evaluation and deployment. At **Yapı Kredi Teknoloji** (7 months), I developed models that read Turkish banking documents and extract the important information.
+# 👋 Hallo, ich bin Barış Kaplan
 
-My main areas are generative AI, LLMs, AI agents, document AI and computer vision. I also like sharing what I know: I have taught bootcamps, hosted live sessions and written technical articles. With degrees in Computer Engineering and Business Administration, I can explain technology clearly to both technical and non-technical people.
+**Ingenieur für Künstliche Intelligenz (KI) und Maschinelles Lernen (ML)**<br>
+**Student im Master of Science (M.Sc.) Data Science an der Technischen Universität Hamburg (TUHH)**
 
-I am now looking for a working student position in which I can build AI solutions, automate everyday work and help colleagues adopt new tools.
+Ich mache aus Ideen funktionierende KI-Lösungen und helfe Menschen, sie sicher zu nutzen.
+
+Vor meinem Masterstudium habe ich zwei Jahre in Vollzeit als Ingenieur gearbeitet. Bei **Huawei Technologies** (17 Monate) habe ich KI-Lösungen und Proofs of Concept (PoCs) für Kunden in der Türkei und im Ausland entwickelt. Ich war vom ersten Gespräch über den Bedarf bis zu Datenaufbereitung, Modelltraining, Evaluation und Bereitstellung beteiligt. Bei **Yapı Kredi Teknoloji** (7 Monate) habe ich Modelle entwickelt, die türkische Bankdokumente lesen und die wichtigen Informationen daraus extrahieren.
+
+Meine Schwerpunkte sind generative KI, große Sprachmodelle (Large Language Models, LLMs), KI-Agenten, Dokumenten-KI und Computer Vision. Ich gebe mein Wissen auch gerne weiter: Ich habe Bootcamps gegeben, Live-Veranstaltungen moderiert und Fachartikel geschrieben. Durch meine Abschlüsse in Computer Engineering und Business Administration kann ich Technik für Fachleute und Nicht-Fachleute verständlich erklären.
+
+**Mein klarer Schwerpunkt und mein berufliches Ziel ist die Künstliche Intelligenz (KI).** Ich suche jetzt eine Stelle als Werkstudent, in der ich KI-Lösungen entwickeln, alltägliche Arbeit mit KI automatisieren und Kolleginnen und Kollegen bei der Einführung neuer KI-Tools unterstützen kann.
 
 📧 [bariskaplan2000@gmail.com](mailto:bariskaplan2000@gmail.com) · [LinkedIn](https://www.linkedin.com/in/baris-kaplan-896652175/) · [Portfolio](https://baris000-eng.github.io/) · [Medium](https://medium.com/@bkaplan18)
 
-## 🔎 Looking for a Working Student Position in AI (Werkstudent KI)
+## 🔎 Ich suche eine Werkstudentenstelle im Bereich Künstliche Intelligenz (KI)
 
-**Position**
+> **Auf einen Blick:** Werkstudent KI · 20 Stunden pro Woche · Hamburg · verfügbar ab 4. Januar 2027 · zwei Jahre KI-Erfahrung in Vollzeit
 
-| | |
-|---|---|
-| **Desired position** | Working Student (Werkstudent) in Artificial Intelligence |
-| **Fields of interest** | Generative AI, AI agents, machine learning, data science, automation, AI adoption |
-| **Type of employment** | Part-time, alongside my studies |
-| **Number of weekly working hours possible** | 20 hours |
-
-**Availability**
+### 💼 1. Position
 
 | | |
 |---|---|
-| **Earliest start date** | 4 January 2027 |
-| **Notice period** | None |
-| **Duration of employment** | At least 12 months, until 31 March 2028 |
-| **Extension** | Possible after 31 March 2028 by mutual agreement |
+| **Gewünschte Position** | Werkstudent im Bereich Künstliche Intelligenz (KI) |
+| **Art der Beschäftigung** | Teilzeit, neben meinem Masterstudium |
+| **Wochenarbeitszeit** | 20 Stunden pro Woche |
+| **Arbeitserlaubnis** | Ja: Aufenthaltserlaubnis zum Studium (§ 16b AufenthG), die eine Werkstudententätigkeit mit 20 Stunden pro Woche erlaubt |
 
-**Location and Working Mode**
+### 🎯 2. Gewünschte Aufgaben
+
+| Bereich | Beispiele |
+|---|---|
+| **Generative Künstliche Intelligenz (KI) und große Sprachmodelle (LLMs)** | Chatbots und Assistenten entwickeln, die Fragen aus Unternehmensdokumenten beantworten |
+| **KI-Agenten und Automatisierung** | Wiederkehrende Aufgaben wie Zusammenfassungen, Berichte und das Sortieren von Anfragen mit KI automatisieren |
+| **Maschinelles Lernen und Data Science** | Daten aufbereiten sowie Modelle trainieren, testen und vergleichen |
+| **Dokumenten-KI und Computer Vision** | Informationen aus Dokumenten, Bildern und Videos extrahieren |
+| **Einführung von KI** | Anleitungen und Schulungen vorbereiten und bei der Nutzung neuer KI-Tools helfen |
+
+### 📅 3. Verfügbarkeit
 
 | | |
 |---|---|
-| **Place of residence** | 21073 Hamburg (Harburg), Germany |
-| **Preferred working location** | Hamburg |
-| **Other possible working locations** | Kiel, Lübeck, Schwerin, Bremen and Hannover (all close to Hamburg), and Berlin |
-| **Working modes** | On-site, hybrid or remote. For Berlin: remote only, with occasional office visits. |
+| **Frühester Starttermin** | Montag, 4. Januar 2027 |
+| **Kündigungsfrist** | Keine |
+| **Mindestdauer** | 12 Monate |
+| **Geplantes Ende** | Freitag, 31. März 2028 (insgesamt fast 15 Monate) |
+| **Verlängerung** | Nach dem 31. März 2028 möglich, wenn beide Seiten zustimmen |
 
-**Studies**
-
-| | |
-|---|---|
-| **University** | Hamburg University of Technology (TUHH) |
-| **Degree program** | M.Sc. Data Science |
-| **Student status** | Enrolled full-time and on-site |
-| **Current semester** | 3rd semester (winter semester 2026/2027) |
-| **Expected graduation** | 31 March 2028 |
-
-**Qualifications**
+### 📍 4. Arbeitsort
 
 | | |
 |---|---|
-| **Professional experience** | 2 years full-time in AI and machine learning, plus six internships |
-| **Main technologies** | Python, PyTorch, Hugging Face, LangGraph, MCP, RAG, FastAPI, SQL, Docker, Git |
-| **English** | Advanced (C1) |
-| **German** | Upper intermediate (B2) |
-| **Turkish** | Native |
-| **French** | Beginner (A1) |
+| **Wohnort** | 21073 Hamburg (Harburg), Deutschland |
+| **Bevorzugter Arbeitsort** | Hamburg |
+| **Weitere mögliche Arbeitsorte** | Kiel, Lübeck, Schwerin, Bremen, Hannover und Berlin |
 
-## 🤝 How I Can Support Your Team
+### 🏢 5. Arbeitsmodelle
 
-| Area | What I have done |
+| Arbeitsort | Vor Ort | Hybrid | Remote |
+|---|:---:|:---:|:---:|
+| **Hamburg** | ✅ | ✅ | ✅ |
+| **Kiel, Lübeck, Schwerin, Bremen, Hannover** | ✅ | ✅ | ✅ |
+| **Berlin** | ❌ | ❌ | ✅ mit gelegentlichen Bürobesuchen |
+
+### 🎓 6. Aktuelles Studium
+
+| | |
 |---|---|
-| **LLMs and RAG** | Developed a complete RAG pipeline, built a question answering system for long meeting documents, and compared Mistral 7B, Llama 2 and Llama 3.1 |
-| **Agents and automation** | Built multi-agent and MCP projects, co-developed a career coach agent with Dify and n8n, and automated meeting notes and summaries |
-| **Document AI** | Fine-tuned the Donut Transformer for Turkish banking documents and improved extraction accuracy by about 5% |
-| **Computer vision** | Trained YOLO models and developed a desktop application for video analysis |
-| **Training and AI adoption** | Delivered three bootcamp sessions, hosted two live YouTube sessions, and advised customers in Türkiye and abroad |
+| **Universität** | Technische Universität Hamburg (TUHH) |
+| **Studiengang** | Master of Science (M.Sc.) in Data Science |
+| **Studienstatus** | Immatrikuliert, Vollzeit- und Präsenzstudium |
+| **Aktuelles Semester** | 3. Semester (Wintersemester 2026/2027) |
+| **Voraussichtlicher Abschluss** | 31. März 2028 |
 
-## 🚀 Featured Projects
+### 🧠 7. Erfahrung und wichtigste Technologien
 
-**[AI Assistant for Material Orders](https://github.com/Baris000-eng/AI_Assistant_Project)**<br>
-Turns free-text order messages into a validated order list. The LLM extracts the data, Python checks and calculates, and unclear orders lead to a question instead of a guess.<br>
+| | |
+|---|---|
+| **Vollzeiterfahrung** | 2 Jahre: Huawei Technologies (17 Monate) und Yapı Kredi Teknoloji (7 Monate) |
+| **Praktika** | 6 Praktika in Künstlicher Intelligenz (KI), Big Data, Softwareentwicklung, Testing und Wirtschaft |
+| **Programmierung** | Python, SQL, Java |
+| **KI und Maschinelles Lernen** | PyTorch, Hugging Face, scikit-learn |
+| **Große Sprachmodelle (LLMs) und Agenten** | LangGraph, Model Context Protocol (MCP), Retrieval-Augmented Generation (RAG), Dify, n8n |
+| **Backend und Tools** | FastAPI, Flask, Docker, Git |
+
+### 🗣️ 8. Sprachen
+
+| Sprache | Niveau |
+|---|---|
+| **Englisch** | Fortgeschritten (C1) |
+| **Deutsch** | Gute Kenntnisse (B2) |
+| **Türkisch** | Muttersprache |
+| **Französisch** | Grundkenntnisse (A1) |
+
+### 📧 9. Kontakt
+
+| | |
+|---|---|
+| **E-Mail** | [bariskaplan2000@gmail.com](mailto:bariskaplan2000@gmail.com) |
+| **LinkedIn** | [baris-kaplan-896652175](https://www.linkedin.com/in/baris-kaplan-896652175/) |
+| **Telefonnummer** | Auf Anfrage per E-Mail |
+
+## 🤝 So kann ich Ihr Team unterstützen
+
+| Bereich | Was ich bereits gemacht habe |
+|---|---|
+| **Große Sprachmodelle (LLMs) und Retrieval-Augmented Generation (RAG)** | Eine vollständige RAG-Pipeline entwickelt, ein Fragesystem für lange Meeting-Dokumente gebaut und Mistral 7B, Llama 2 und Llama 3.1 verglichen |
+| **Agenten und Automatisierung** | Projekte mit mehreren Agenten und dem Model Context Protocol (MCP) entwickelt, einen Karriere-Agenten mit Dify und n8n mitentwickelt und Meeting-Notizen und Zusammenfassungen automatisiert |
+| **Dokumenten-KI (Künstliche Intelligenz)** | Den Donut Transformer für türkische Bankdokumente angepasst und die Genauigkeit der Extraktion um etwa 5 % verbessert |
+| **Computer Vision** | YOLO-Modelle trainiert und eine Desktop-Anwendung zur Videoanalyse entwickelt |
+| **Schulung und Einführung von KI** | Drei Bootcamp-Einheiten gegeben, zwei YouTube-Livestreams moderiert und Kunden in der Türkei und im Ausland beraten |
+
+## 🚀 Ausgewählte Projekte
+
+**[Assistent für Materialbestellungen mit Künstlicher Intelligenz (KI)](https://github.com/Baris000-eng/AI_Assistant_Project)**<br>
+Macht aus Bestellungen in Freitext eine geprüfte Bestellliste. Das Sprachmodell (LLM) extrahiert die Daten, Python prüft und rechnet. Unklare Bestellungen führen zu einer Rückfrage statt zu einer Schätzung.<br>
 `Python` `Groq` `Pydantic` `pytest`
 
-**[MCP Documentation Search Server and Assistant](https://github.com/Baris000-eng/MCP_Documentation_Search_Server_and_AI_Assistant_Project)**<br>
-Lets AI tools such as Claude Code and Cursor search project documentation. It is read-only and returns short, ranked sections to save tokens.<br>
+**[Dokumentationssuche und Assistent mit dem Model Context Protocol (MCP)](https://github.com/Baris000-eng/MCP_Documentation_Search_Server_and_AI_Assistant_Project)**<br>
+Ermöglicht KI-Tools wie Claude Code und Cursor, Projektdokumentation zu durchsuchen. Der Server hat nur Lesezugriff und liefert kurze, sortierte Abschnitte, um Tokens zu sparen.<br>
 `Python` `MCP` `BM25` `Pydantic` `pytest`
 
-**[LangGraph Multi-Agent Question Answering and Coding](https://github.com/Baris000-eng/LangGraph_Multi_AI_Agent_Question_Answering_and_Coding_Project)**<br>
-A router chooses a specialist agent, and a reviewer checks the answer and can send it back once for improvement.<br>
+**[Mehrere KI-Agenten für Fragen und Programmieraufgaben mit LangGraph](https://github.com/Baris000-eng/LangGraph_Multi_AI_Agent_Question_Answering_and_Coding_Project)**<br>
+Ein Router wählt einen spezialisierten Agenten aus. Ein Reviewer prüft die Antwort und kann sie einmal zur Verbesserung zurückgeben.<br>
 `Python` `LangGraph` `Groq` `pytest`
 
-**[Real-Time Taxi Fleet Monitoring](https://github.com/Baris000-eng/Real_Time_Traffic_Monitoring_App)** (team project)<br>
-Processes location data of more than 10,000 taxis and shows speed, distance and violations on a live map.<br>
+**[Überwachung einer Taxiflotte in Echtzeit](https://github.com/Baris000-eng/Real_Time_Traffic_Monitoring_App)** (Teamprojekt)<br>
+Verarbeitet Standortdaten von mehr als 10.000 Taxis und zeigt Geschwindigkeit, Strecke und Verstöße auf einer Live-Karte.<br>
 `Kafka` `Flink` `Redis` `PostgreSQL` `Docker`
 
-**[Medical Image Analysis](https://github.com/Baris000-eng/Medical_Image_Analysis)**<br>
-Segments eye vessels and colon tissue, and classifies images with a convolutional neural network.<br>
+**[Medizinische Bildanalyse](https://github.com/Baris000-eng/Medical_Image_Analysis)**<br>
+Segmentiert Blutgefäße im Auge und Darmgewebe und klassifiziert Bilder mit einem Convolutional Neural Network (CNN).<br>
 `Python` `PyTorch` `OpenCV`
 
-**[Human-Centric AI Projects](https://github.com/Baris000-eng/HCAI-PBL-Projects)** (TUHH course projects)<br>
-Covers explainable models, active learning and a movie recommender that learns from user preferences.<br>
+**[Projekte zu menschenzentrierter KI](https://github.com/Baris000-eng/HCAI-PBL-Projects)** (Kursprojekte an der TUHH)<br>
+Behandelt erklärbare Modelle, Active Learning und Filmempfehlungen, die aus den Vorlieben der Nutzer lernen.<br>
 `Python` `Django` `scikit-learn`
 
-More Projects: [NLP notebooks](https://github.com/Baris000-eng/NLP_Coding_Works_and_Projects) · [Text-to-speech with WebGPU](https://github.com/Baris000-eng/GPU_Programming_TTS_Inference_Interface) · [Text summarization app](https://github.com/Baris000-eng/Streamlit_Powered_Text_Summarization_App) · [FastAPI projects](https://github.com/Baris000-eng/FastAPI-Projects) · [University projects](https://github.com/Baris000-eng/My_University_Projects)
+Weitere Projekte: [Notebooks zu Natural Language Processing (NLP)](https://github.com/Baris000-eng/NLP_Coding_Works_and_Projects) · [Sprachausgabe mit WebGPU](https://github.com/Baris000-eng/GPU_Programming_TTS_Inference_Interface) · [App für Textzusammenfassungen](https://github.com/Baris000-eng/Streamlit_Powered_Text_Summarization_App) · [FastAPI-Projekte](https://github.com/Baris000-eng/FastAPI-Projects) · [Universitätsprojekte](https://github.com/Baris000-eng/My_University_Projects)
 
-## 💼 Experience
+## 💼 Berufserfahrung
 
-**AI and Machine Learning Engineer, Huawei Technologies** | April 2024 – August 2025
-- Developed and deployed AI solutions and cloud-based proofs of concept for customers in Türkiye and abroad
-- Built a visual question answering system for long customer-meeting documents
-- Automated meeting notes, summaries and live translated captions with Python and Gemini
-- Created text, image and video content with generative AI for local and global marketing teams
+**Ingenieur für Künstliche Intelligenz (KI) und Maschinelles Lernen (ML), Huawei Technologies** | April 2024 – August 2025
+- KI-Lösungen und cloudbasierte Proofs of Concept (PoCs) für Kunden in der Türkei und im Ausland entwickelt und bereitgestellt
+- Ein Visual-Question-Answering-System (VQA) für lange Dokumente aus Kundenmeetings gebaut
+- Meeting-Notizen, Zusammenfassungen und live übersetzte Untertitel mit Python und Gemini automatisiert
+- Texte, Bilder und Videos mit generativer KI für lokale und globale Marketingteams erstellt
 
-**Assistant NLP R&D Engineer, Yapı Kredi Teknoloji** | September 2023 – March 2024
-- Fine-tuned the Donut Transformer to read Turkish banking documents
-- Compared Mistral 7B and Llama 2, and integrated Llama 2 into information extraction
-- Worked on named entity recognition and document classification
+**Assistant Natural Language Processing (NLP) Research and Development (R&D) Engineer, Yapı Kredi Teknoloji** | September 2023 – März 2024
+- Den Donut Transformer für das Lesen türkischer Bankdokumente angepasst
+- Mistral 7B und Llama 2 verglichen und Llama 2 in die Informationsextraktion integriert
+- An Named Entity Recognition (NER) und Dokumentenklassifikation gearbeitet
 
-**Internships** | 2021 – 2023
-- **Fibabanka:** MLOps and big data. Automated five daily jobs with Airflow and analysed employee churn
-- **OBSS:** Java development with Spring Boot and React
-- **Aktek Bilişim:** Turkish NLP and chatbot backend, then market research on AI software
-- **Insumo and Dimo:** Software testing, and international market research
+**Praktika** | 2021 – 2023
+- **Fibabanka:** Machine Learning Operations (MLOps) und Big Data. Fünf tägliche Abläufe mit Airflow automatisiert und Mitarbeiterfluktuation analysiert
+- **OBSS:** Java-Entwicklung mit Spring Boot und React
+- **Aktek Bilişim:** Türkische Sprachverarbeitung und Chatbot-Backend, danach Marktforschung zu KI-Software
+- **Insumo und Dimo:** Softwaretests und internationale Marktforschung
 
-## 🎓 Education
+## 🎓 Ausbildung
 
-- **M.Sc. Data Science**, Hamburg University of Technology | 2025 – 2028, currently 3rd semester
-- **B.Sc. Computer Engineering and B.A. Business Administration** (double major), Koç University, Istanbul | 2018 – 2023, GPA 3.30 / 4.00
+- **Master of Science (M.Sc.) in Data Science**, Technische Universität Hamburg (TUHH) | 2025 – 2028, aktuell 3. Semester
+- **Bachelor of Science (B.Sc.) in Computer Engineering und Bachelor of Arts (B.A.) in Business Administration** (Doppelstudium), Koç University, Istanbul | 2018 – 2023, Grade Point Average (GPA) 3,30 von 4,00 (4,00 ist die Bestnote)
 
-## 🛠️ Skills
+## 🛠️ Kenntnisse
 
-| Area | Tools |
+| Bereich | Tools |
 |---|---|
-| **Languages** | Python, Java, SQL, JavaScript, C |
-| **AI and ML** | PyTorch, TensorFlow, scikit-learn, Hugging Face, OpenCV |
-| **Generative AI** | LangGraph, MCP, RAG, Dify, n8n, Ollama, Stable Diffusion |
-| **Backend and data** | FastAPI, Flask, Django, PostgreSQL, MongoDB, Spark, Kafka, Airflow |
-| **Cloud and tools** | Huawei Cloud, Docker, Git, Jira, Power BI, Microsoft 365, Google Workspace |
+| **Programmiersprachen** | Python, Java, SQL, JavaScript, C |
+| **Künstliche Intelligenz (KI) und Maschinelles Lernen (ML)** | PyTorch, TensorFlow, scikit-learn, Hugging Face, OpenCV |
+| **Generative KI** | LangGraph, Model Context Protocol (MCP), Retrieval-Augmented Generation (RAG), Dify, n8n, Ollama, Stable Diffusion |
+| **Backend und Daten** | FastAPI, Flask, Django, PostgreSQL, MongoDB, Spark, Kafka, Airflow |
+| **Cloud und Tools** | Huawei Cloud, Docker, Git, Jira, Power BI, Microsoft 365, Google Workspace |
 
-## 📜 Certifications, Articles and Talk
+## 📜 Zertifikate, Artikel und Vortrag
 
-- **Certifications:** Huawei Certified Cloud Developer Professional (AI) and Associate (AI, Big Data, Tech Essentials)
-- **Articles:** [Building a text extraction pipeline](https://medium.com/huawei-developers/%EF%B8%8Fimplementation-of-an-end-to-end-text-extraction-pipeline-using-huawei-clouds-optical-character-48ff079400a9) · [How Stable Diffusion settings change the result](https://medium.com/huawei-developers/%EF%B8%8Fwhat-is-stable-diffusion-how-pipe-parameters-influence-the-outcome-of-stable-diffusion-inference-f59cdff9e2c6) · [ModelArts compared with SageMaker](https://medium.com/huawei-developers/cloud-ai-smackdown-huawei-cloud-modelarts-vs-aws-sagemaker-67e30dcab14a) · [All articles](https://medium.com/@bkaplan18)
-- **Talk:** [AI and its application areas](https://www.youtube.com/live/3m7KuZ_7W78), with Selçuk University (in Turkish)
+- **Zertifikate:** Huawei Certified Cloud Developer Professional (AI) und Associate (AI, Big Data, Tech Essentials)
+- **Artikel (auf Englisch):** [Pipeline zur Textextraktion](https://medium.com/huawei-developers/%EF%B8%8Fimplementation-of-an-end-to-end-text-extraction-pipeline-using-huawei-clouds-optical-character-48ff079400a9) · [Einstellungen von Stable Diffusion](https://medium.com/huawei-developers/%EF%B8%8Fwhat-is-stable-diffusion-how-pipe-parameters-influence-the-outcome-of-stable-diffusion-inference-f59cdff9e2c6) · [ModelArts und SageMaker im Vergleich](https://medium.com/huawei-developers/cloud-ai-smackdown-huawei-cloud-modelarts-vs-aws-sagemaker-67e30dcab14a) · [Alle Artikel](https://medium.com/@bkaplan18)
+- **Vortrag:** [Künstliche Intelligenz (KI) und ihre Anwendungsgebiete](https://www.youtube.com/live/3m7KuZ_7W78), mit der Selçuk University (auf Türkisch)
 
 ---
 
-📫 Do you have a suitable position? I look forward to your [email](mailto:bariskaplan2000@gmail.com) or your message on [LinkedIn](https://www.linkedin.com/in/baris-kaplan-896652175/).
+📫 Haben Sie eine passende Stelle? Ich freue mich auf Ihre [E-Mail](mailto:bariskaplan2000@gmail.com) oder Ihre Nachricht auf [LinkedIn](https://www.linkedin.com/in/baris-kaplan-896652175/).
