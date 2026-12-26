@@ -14,16 +14,53 @@ I am now looking for a working student position in which I can build AI solution
 
 ## 🔎 Looking for a Working Student Position in AI (Werkstudent KI)
 
+**Position**
+
 | | |
 |---|---|
-| **Start** | 4 January 2027, no notice period |
-| **Duration** | Until 31 March 2028, extension possible |
-| **Hours** | 20 hours per week |
-| **Preferred city** | Hamburg |
-| **Other cities** | Kiel, Lübeck, Schwerin, Bremen and Hannover (all close to Hamburg), and Berlin |
+| **Desired position** | Working Student (Werkstudent) in Artificial Intelligence |
+| **Fields of interest** | Generative AI, AI agents, machine learning, data science, automation, AI adoption |
+| **Type of employment** | Part-time, alongside my studies |
+| **Weekly working hours** | 20 hours |
+
+**Availability**
+
+| | |
+|---|---|
+| **Earliest start date** | 4 January 2027 |
+| **Notice period** | None |
+| **Duration of employment** | At least 12 months, until 31 March 2028 |
+| **Extension** | Possible after 31 March 2028 by mutual agreement |
+
+**Location and Working Mode**
+
+| | |
+|---|---|
+| **Place of residence** | 21073 Hamburg (Harburg), Germany |
+| **Preferred working location** | Hamburg |
+| **Other possible working locations** | Kiel, Lübeck, Schwerin, Bremen and Hannover (all close to Hamburg), and Berlin |
 | **Working modes** | On-site, hybrid or remote. For Berlin: remote only, with occasional office visits. |
-| **Languages** | English (C1), German (B2), Turkish (native), French (A1) |
-| **Interests** | Generative AI, AI agents, automation, machine learning, AI adoption |
+
+**Studies**
+
+| | |
+|---|---|
+| **University** | Hamburg University of Technology (TUHH) |
+| **Degree program** | M.Sc. Data Science |
+| **Student status** | Enrolled full-time and on-site |
+| **Current semester** | 3rd semester (winter semester 2026/2027) |
+| **Expected graduation** | 31 March 2028 |
+
+**Qualifications**
+
+| | |
+|---|---|
+| **Professional experience** | 2 years full-time in AI and machine learning, plus six internships |
+| **Main technologies** | Python, PyTorch, Hugging Face, LangGraph, MCP, RAG, FastAPI, SQL, Docker, Git |
+| **English** | Advanced (C1) |
+| **German** | Upper intermediate (B2) |
+| **Turkish** | Native |
+| **French** | Beginner (A1) |
 
 ## 🤝 How I Can Support Your Team
 
