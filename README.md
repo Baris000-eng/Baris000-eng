@@ -47,7 +47,7 @@ I bring two years of full-time engineering experience in Artificial Intelligence
 My two years of full-time experience come from two companies:
 
 - **Huawei Technologies** (April 2024 – August 2025, 17 months): Artificial Intelligence (AI) and Machine Learning (ML) Engineer. I worked directly with customers in Türkiye and abroad, built cloud-based Proofs of Concept (PoCs), automated office work, created content for marketing teams and delivered training.
-- **Yapı Kredi Teknoloji** (September 2023 – March 2024, 7 months): Assistant Research and Development (R&D) Engineer. I developed models that read Turkish banking documents and extract the important information from them.
+- **Yapı Kredi Teknoloji** (September 2023 – March 2024, 7 months): Assistant Natural Language Processing (NLP) Research and Development (R&D) Engineer. I developed models that read Turkish banking documents and extract the important information from them.
 
 | Area | How I can support your team | What I have already done |
 |---|---|---|
@@ -339,7 +339,7 @@ flowchart LR
 - Converted models between Open Neural Network Exchange (ONNX), PyTorch and TensorFlow formats.
 - Tested Graphics Processing Unit (GPU) and Neural Processing Unit (NPU) configurations and benchmarked Large Language Models (LLMs).
 
-### Assistant Research and Development (R&D) Engineer, Yapı Kredi Teknoloji
+### Assistant Natural Language Processing (NLP) Research and Development (R&D) Engineer, Yapı Kredi Teknoloji
 *Full-time | September 2023 – March 2024*
 
 - Fine-tuned the Donut Transformer to read Turkish banking documents without a separate text recognition step.
