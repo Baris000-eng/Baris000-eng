@@ -16,7 +16,9 @@ Harburg is a district in the south of Hamburg, where my university is also locat
 
 **I am ready to support your Artificial Intelligence (AI) team from Monday, 4 January 2027.**
 
-I bring two years of full-time engineering experience in Artificial Intelligence (AI) and Machine Learning (ML) from Huawei Technologies and Yapı Kredi Teknoloji. I can support your team with Generative Artificial Intelligence, Large Language Models (LLMs), agents and automation, computer vision, document analysis, Python software development, and training for your colleagues.
+I bring two years of full-time engineering experience in Artificial Intelligence (AI) and Machine Learning (ML): 17 months at Huawei Technologies and 7 months at Yapı Kredi Teknoloji. I have built solutions from the first customer conversation to data preparation, model training, evaluation and deployment. I have also taught others how to use them, and I explain technology clearly to both technical and non-technical people.
+
+[See in detail how I can support your team](#support)
 
 ⏰ **Working hours:** 20 hours per week<br>
 📅 **Duration:** at least 12 months (12+), from Monday, 4 January 2027 to Friday, 31 March 2028<br>
@@ -33,6 +35,32 @@ I bring two years of full-time engineering experience in Artificial Intelligence
 [See all details about the position I am looking for](#working-student)
 
 </div>
+
+---
+
+<a id="support"></a>
+
+## 🤝 How I Can Support Your Team
+
+My two years of full-time experience come from two companies:
+
+- **Huawei Technologies** (April 2024 – August 2025, 17 months): Artificial Intelligence and Machine Learning Engineer. I worked directly with customers in Türkiye and abroad, built cloud-based Proofs of Concept (PoCs), automated office work, created content for marketing teams and delivered training.
+- **Yapı Kredi Teknoloji** (September 2023 – March 2024, 7 months): Assistant Research and Development (R&D) Engineer. I developed models that read Turkish banking documents and extract the important information from them.
+
+| Area | How I can support your team | What I have already done |
+|---|---|---|
+| ✨ **Generative Artificial Intelligence** | Create text, images and videos for your marketing, internal communication and presentations, and choose suitable models for them | Created text, image and video content for the local and global marketing teams of Huawei Cloud, with Large Language Models (LLMs), Stable Diffusion and HunyuanVideo; prepared a Stable Diffusion demonstration for a robotics customer |
+| 💬 **Large Language Models (LLMs)** | Build assistants and chatbots that answer questions from your own documents, and compare models before you decide on one | Developed a complete Retrieval-Augmented Generation (RAG) pipeline; built a Visual Question Answering (VQA) system for long customer-meeting documents; compared Mistral 7B, Llama 2 and Llama 3.1 by context window and processing time; fine-tuned T5 Large to extend chatbot training data |
+| 🤖 **Agents and automation** | Automate repeated tasks such as meeting notes, summaries, reports and the sorting of requests | Co-developed a career coach and résumé optimizer agent with Dify and n8n; automated meeting notes, summaries and live translated captions with Python, Gemini and Google Workspace; automated five daily jobs, including emailed reports, with Apache Airflow during my internship at Fibabanka |
+| 👁️ **Computer vision** | Detect objects, people and movements in images and videos, and prepare the data needed for this | Trained YOLOv3, YOLOv5 and DeepNet models on Huawei Atlas servers; developed a desktop application for video analysis with labelling, pose estimation and video summarization; fine-tuned video captioning models; analysed player and match movements at the Koç University Artificial Intelligence Lab |
+| 📄 **Document analysis** | Read, classify and structure documents such as contracts, receipts and forms, so that nobody has to copy the information by hand | Fine-tuned the Donut Transformer for Turkish banking documents; improved the accuracy of information-extraction pipelines by about 5%; added page-by-page processing to Optical Character Recognition (OCR); worked on Named Entity Recognition (NER) and document classification |
+| 🐍 **Python software development** | Turn an idea into a working script, web application, desktop application or programming interface | Worked with FastAPI, Flask, Django, PyQt5 and Tkinter; wrote scripts that prepare documents for labelling; co-developed a classroom management web application with separate dashboards for four user groups |
+| 📊 **Data analysis and reporting** | Clean, analyse and visualize your data, and prepare clear reports and dashboards | Carried out Exploratory Data Analysis (EDA) with Python and PySpark; analysed employee churn and identified the ten most important reasons for leaving; worked with Structured Query Language (SQL), Microsoft Power BI and Excel |
+| ☁️ **Cloud solutions and Proofs of Concept (PoCs)** | Test quickly whether an idea works before your team invests more time and money in it | Developed, tested and deployed Proofs of Concept on Huawei Cloud ModelArts for customers in Türkiye and abroad; tested Graphics Processing Unit (GPU) and Neural Processing Unit (NPU) configurations; discussed budgeting with customers |
+| 🎓 **Training for your colleagues** | Prepare and deliver training sessions, guides and presentations, so that everyone can use Artificial Intelligence with confidence | Delivered three Huawei Cloud Artificial Intelligence bootcamp sessions; hosted two live YouTube sessions; co-led weekly pair-programming and training sessions at Fibabanka; wrote technical articles in English and Turkish |
+| 🔄 **Change management and Artificial Intelligence adoption** | Find useful applications together with your departments, support colleagues during the change and collect their questions and feedback | Translated customer requirements into practical solutions; explained them to technical and non-technical people, including product and project managers; provided onsite and remote customer support in an international environment |
+
+**How I work:** I work in a structured and independent way, take ownership and bring in new ideas. I have used Scrum, Jira, Confluence and Notion to plan tasks, follow progress and document results.
 
 ---
 
@@ -60,15 +88,16 @@ I bring two years of full-time engineering experience in Artificial Intelligence
 
 ### 📑 On This Page
 
-1. [Working Student position I am looking for](#working-student)
-2. [About me](#about-me)
-3. [Main areas of interest](#interests)
-4. [Featured projects](#projects)
-5. [Professional experience](#experience)
-6. [Education](#education)
-7. [Technical and non-technical skills](#skills)
-8. [Articles and live talk](#articles)
-9. [Contact](#contact)
+1. [How I can support your team](#support)
+2. [Working Student position I am looking for](#working-student)
+3. [About me](#about-me)
+4. [Main areas of interest](#interests)
+5. [Featured projects](#projects)
+6. [Professional experience](#experience)
+7. [Education](#education)
+8. [Technical and non-technical skills](#skills)
+9. [Articles and live talk](#articles)
+10. [Contact](#contact)
 
 ---
 
@@ -432,7 +461,7 @@ flowchart LR
 
 ---
 
-## 🤝 Non-Technical Skills
+## 🌟 Non-Technical Skills
 
 | Category | Skills |
 |---|---|
