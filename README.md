@@ -16,9 +16,9 @@
 
 **🔗 Profiles and Websites**
 
-- **Portfolio website:** [baris000-eng.github.io](https://baris000-eng.github.io/)
 - **LinkedIn:** [linkedin.com/in/baris-kaplan-896652175](https://www.linkedin.com/in/baris-kaplan-896652175/)
 - **Medium:** [medium.com/@bkaplan18](https://medium.com/@bkaplan18)
+- **Portfolio website:** [baris000-eng.github.io](https://baris000-eng.github.io/)
 - **LeetCode:** [leetcode.com/Baris000-eng](https://leetcode.com/Baris000-eng/)
 - **HackerRank:** [hackerrank.com/bkaplan18](https://www.hackerrank.com/bkaplan18)
 
