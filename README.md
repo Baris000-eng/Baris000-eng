@@ -1,5 +1,5 @@
 <details name="language">
-<summary><h3>🇬🇧 English Version (Englische Version)</h3></summary>
+<summary><h3>🇬🇧 English Version (die Englische Version)</h3></summary>
 
 <div align="center">
 
@@ -289,7 +289,7 @@ I create reports and presentations, plan tasks and document results so that ever
 </details>
 
 <details name="language">
-<summary><h3>🇩🇪 German Version (Deutsche Version)</h3></summary>
+<summary><h3>🇩🇪 German Version (die Deutsche Version)</h3></summary>
 
 <div align="center">
 
