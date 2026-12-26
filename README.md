@@ -1,5 +1,5 @@
 <details name="language">
-<summary><h3>🇬🇧 English Version (die Englische Version)</h3></summary>
+<summary><h3>🇬🇧 English Version (die englische Version)</h3></summary>
 
 <div align="center">
 
@@ -73,14 +73,14 @@ My main areas are generative AI, Large Language Models (LLMs), AI agents, docume
 |---|---|
 | **Place of residence** | 21073 Hamburg (Harburg), Germany |
 | **Preferred working location** | Hamburg |
-| **Other possible working locations** | Kiel, Lübeck, Lünerburg, Bremen, Stade, Buxtehude, Uelzen, Neumünster, Schwerin, Hannover and Berlin |
+| **Other possible working locations** | Kiel, Lübeck, Lüneburg, Bremen, Stade, Buxtehude, Uelzen, Neumünster, Schwerin, Hannover and Berlin |
 
 ### 🏢 5. Working Modes
 
 | Working location | On-site | Hybrid | Remote |
 |---|:---:|:---:|:---:|
 | **Hamburg** | ✅ | ✅ | ✅ |
-| **Kiel, Lübeck, Bremen, Lüneburg, Stade, Buxtehude, Uelzen, Neumünster, Schwerin, Hannover** | ✅ | ✅ | ✅ |
+| **Kiel, Lübeck, Lüneburg, Bremen, Stade, Buxtehude, Uelzen, Neumünster, Schwerin, Hannover** | ✅ | ✅ | ✅ |
 | **Berlin** | ❌ | ❌ | ✅ with occasional office visits |
 
 ### 🎓 6. Current Studies
@@ -196,6 +196,13 @@ More projects: [Natural Language Processing (NLP) notebooks](https://github.com/
 | **Bachelor of Arts (B.A.) in Business Administration** | 3.52 / 4.00 |
 | **Overall (both degrees)** | 3.30 / 4.00 |
 
+- **High school diploma**, Istanbul Atatürk High School of Science (İstanbul Atatürk Fen Lisesi), Istanbul, Türkiye | 2014 – 2018
+
+| | |
+|---|---|
+| **Type of school** | Science high school with a focus on mathematics and natural sciences |
+| **Grade Point Average (GPA)** | 93.92 / 100 |
+
 ---
 
 ## 🛠️ Technical Skills
@@ -289,7 +296,7 @@ I create reports and presentations, plan tasks and document results so that ever
 </details>
 
 <details name="language">
-<summary><h3>🇩🇪 German Version (die Deutsche Version)</h3></summary>
+<summary><h3>🇩🇪 German Version (die deutsche Version)</h3></summary>
 
 <div align="center">
 
@@ -357,20 +364,20 @@ Meine Schwerpunkte sind generative KI, große Sprachmodelle (Large Language Mode
 | **Geplantes Ende** | Freitag, 31. März 2028 (insgesamt fast 15 Monate) |
 | **Verlängerung** | Nach dem 31. März 2028 möglich, wenn beide Seiten zustimmen |
 
-### 📍 4. Arbeitsort
+### 📍 4. Arbeitsort (Deutschland)
 
 | | |
 |---|---|
 | **Wohnort** | 21073 Hamburg (Harburg), Deutschland |
 | **Bevorzugter Arbeitsort** | Hamburg |
-| **Weitere mögliche Arbeitsorte** | Kiel, Lübeck, Schwerin, Bremen, Hannover und Berlin |
+| **Weitere mögliche Arbeitsorte** | Kiel, Lübeck, Lüneburg, Bremen, Stade, Buxtehude, Uelzen, Neumünster, Schwerin, Hannover und Berlin |
 
 ### 🏢 5. Arbeitsmodelle
 
 | Arbeitsort | Vor Ort | Hybrid | Remote |
 |---|:---:|:---:|:---:|
 | **Hamburg** | ✅ | ✅ | ✅ |
-| **Kiel, Lübeck, Schwerin, Bremen, Hannover** | ✅ | ✅ | ✅ |
+| **Kiel, Lübeck, Lüneburg, Bremen, Stade, Buxtehude, Uelzen, Neumünster, Schwerin, Hannover** | ✅ | ✅ | ✅ |
 | **Berlin** | ❌ | ❌ | ✅ mit gelegentlichen Bürobesuchen |
 
 ### 🎓 6. Aktuelles Studium
@@ -485,6 +492,13 @@ Weitere Projekte: [Notebooks zu Natural Language Processing (NLP)](https://githu
 | **Bachelor of Science (B.Sc.) in Computer Engineering** | 3,17 / 4,00 |
 | **Bachelor of Arts (B.A.) in Business Administration** | 3,52 / 4,00 |
 | **Gesamt (beide Abschlüsse)** | 3,30 / 4,00 |
+
+- **Türkischer Gymnasialabschluss (Lise Diploması)**, Istanbul Atatürk High School of Science (İstanbul Atatürk Fen Lisesi), Istanbul, Türkei | 2014 – 2018
+
+| | |
+|---|---|
+| **Schulart** | Naturwissenschaftliches Gymnasium mit Schwerpunkt Mathematik und Naturwissenschaften |
+| **Notendurchschnitt (GPA)** | 93,92 / 100 (100 ist die Bestnote) |
 
 ---
 
