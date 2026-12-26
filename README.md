@@ -13,6 +13,15 @@
 **Artificial Intelligence (AI) and Machine Learning (ML) Engineer**<br>
 **Master of Science (M.Sc.) student in Data Science at Hamburg University of Technology (Technische Universität Hamburg, TUHH)**
 
+<a href="mailto:bariskaplan2000@gmail.com"><img alt="Email (Personal)" src="https://img.shields.io/badge/Email_(Personal)-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="https://www.linkedin.com/in/baris-kaplan-896652175/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
+<a href="https://baris000-eng.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=githubpages&logoColor=white"></a>
+<a href="https://github.com/Baris000-eng"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://medium.com/@bkaplan18"><img alt="Medium" src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white"></a>
+<a href="https://leetcode.com/Baris000-eng/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"></a>
+<a href="https://www.hackerrank.com/bkaplan18"><img alt="HackerRank" src="https://img.shields.io/badge/HackerRank-00A551?style=for-the-badge&logo=hackerrank&logoColor=white"></a>
+<a href="mailto:bkaplan18@ku.edu.tr"><img alt="Email (Koç University)" src="https://img.shields.io/badge/Email_(Koç_University)-7F1D1D?style=for-the-badge"></a>
+
 I turn ideas into working AI solutions and help people use them with confidence.
 
 Before my master's degree, I worked full-time as an engineer for two years. At **Huawei Technologies** (17 months), I developed AI solutions and Proofs of Concept (PoCs) for customers in Türkiye and abroad. I was involved from the first conversation about their needs to data preparation, model training, evaluation and deployment. At **Yapı Kredi Teknoloji** (7 months), I developed models that read Turkish banking documents and extract the important information.
@@ -20,8 +29,6 @@ Before my master's degree, I worked full-time as an engineer for two years. At *
 My main areas are generative AI, Large Language Models (LLMs), AI agents, document AI and computer vision. I also like sharing what I know: I have taught bootcamps, hosted live sessions and written technical articles. With degrees in Computer Engineering and Business Administration, I can explain technology clearly to both technical and non-technical people.
 
 **My clear focus and career goal is Artificial Intelligence (AI).** I am now looking for a working student position in which I can build AI solutions, automate everyday work with AI and help colleagues adopt new AI tools.
-
-📧 [bariskaplan2000@gmail.com](mailto:bariskaplan2000@gmail.com) · [LinkedIn](https://www.linkedin.com/in/baris-kaplan-896652175/) · [Portfolio](https://baris000-eng.github.io/) · [Medium](https://medium.com/@bkaplan18)
 
 ## 🔎 Looking for a Working Student Position in Artificial Intelligence (AI)
 
@@ -170,7 +177,13 @@ More projects: [Natural Language Processing (NLP) notebooks](https://github.com/
 ## 🎓 Education
 
 - **Master of Science (M.Sc.) in Data Science**, Hamburg University of Technology | 2025 – 2028, currently in the 3rd semester
-- **Bachelor of Science (B.Sc.) in Computer Engineering and Bachelor of Arts (B.A.) in Business Administration** (double major), Koç University, Istanbul | 2018 – 2023, Grade Point Average (GPA) 3.30 / 4.00
+- **Double major**, Koç University, Istanbul | 2018 – 2023
+
+| Degree | Grade Point Average (GPA) |
+|---|---|
+| **Bachelor of Science (B.Sc.) in Computer Engineering** | 3.17 / 4.00 |
+| **Bachelor of Arts (B.A.) in Business Administration** | 3.52 / 4.00 |
+| **Overall (both degrees)** | 3.30 / 4.00 |
 
 ## 🛠️ Technical Skills
 
@@ -277,6 +290,15 @@ I create reports and presentations, plan tasks and document results so that ever
 **Ingenieur für Künstliche Intelligenz (KI) und Maschinelles Lernen (ML)**<br>
 **Student im Master of Science (M.Sc.) Data Science an der Technischen Universität Hamburg (TUHH)**
 
+<a href="mailto:bariskaplan2000@gmail.com"><img alt="E-Mail (Privat)" src="https://img.shields.io/badge/E--Mail_(Privat)-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="https://www.linkedin.com/in/baris-kaplan-896652175/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
+<a href="https://baris000-eng.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=githubpages&logoColor=white"></a>
+<a href="https://github.com/Baris000-eng"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://medium.com/@bkaplan18"><img alt="Medium" src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white"></a>
+<a href="https://leetcode.com/Baris000-eng/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"></a>
+<a href="https://www.hackerrank.com/bkaplan18"><img alt="HackerRank" src="https://img.shields.io/badge/HackerRank-00A551?style=for-the-badge&logo=hackerrank&logoColor=white"></a>
+<a href="mailto:bkaplan18@ku.edu.tr"><img alt="E-Mail (Koç University)" src="https://img.shields.io/badge/E--Mail_(Koç_University)-7F1D1D?style=for-the-badge"></a>
+
 Ich mache aus Ideen funktionierende KI-Lösungen und helfe Menschen, sie sicher zu nutzen.
 
 Vor meinem Masterstudium habe ich zwei Jahre in Vollzeit als Ingenieur gearbeitet. Bei **Huawei Technologies** (17 Monate) habe ich KI-Lösungen und Proofs of Concept (PoCs) für Kunden in der Türkei und im Ausland entwickelt. Ich war vom ersten Gespräch über den Bedarf bis zu Datenaufbereitung, Modelltraining, Evaluation und Bereitstellung beteiligt. Bei **Yapı Kredi Teknoloji** (7 Monate) habe ich Modelle entwickelt, die türkische Bankdokumente lesen und die wichtigen Informationen daraus extrahieren.
@@ -284,8 +306,6 @@ Vor meinem Masterstudium habe ich zwei Jahre in Vollzeit als Ingenieur gearbeite
 Meine Schwerpunkte sind generative KI, große Sprachmodelle (Large Language Models, LLMs), KI-Agenten, Dokumenten-KI und Computer Vision. Ich gebe mein Wissen auch gerne weiter: Ich habe Bootcamps gegeben, Live-Veranstaltungen moderiert und Fachartikel geschrieben. Durch meine Abschlüsse in Computer Engineering und Business Administration kann ich Technik für Fachleute und Nicht-Fachleute verständlich erklären.
 
 **Mein klarer Schwerpunkt und mein berufliches Ziel ist die Künstliche Intelligenz (KI).** Ich suche jetzt eine Stelle als Werkstudent, in der ich KI-Lösungen entwickeln, alltägliche Arbeit mit KI automatisieren und Kolleginnen und Kollegen bei der Einführung neuer KI-Tools unterstützen kann.
-
-📧 [bariskaplan2000@gmail.com](mailto:bariskaplan2000@gmail.com) · [LinkedIn](https://www.linkedin.com/in/baris-kaplan-896652175/) · [Portfolio](https://baris000-eng.github.io/) · [Medium](https://medium.com/@bkaplan18)
 
 ## 🔎 Ich suche eine Werkstudentenstelle im Bereich Künstliche Intelligenz (KI)
 
@@ -434,7 +454,13 @@ Weitere Projekte: [Notebooks zu Natural Language Processing (NLP)](https://githu
 ## 🎓 Ausbildung
 
 - **Master of Science (M.Sc.) in Data Science**, Technische Universität Hamburg (TUHH) | 2025 – 2028, aktuell im 3. Semester
-- **Bachelor of Science (B.Sc.) in Computer Engineering und Bachelor of Arts (B.A.) in Business Administration** (Doppelstudium), Koç University, Istanbul | 2018 – 2023, Grade Point Average (GPA) 3,30 von 4,00 (4,00 ist die Bestnote)
+- **Doppelstudium**, Koç University, Istanbul | 2018 – 2023
+
+| Abschluss | Notendurchschnitt (GPA, 4,00 ist die Bestnote) |
+|---|---|
+| **Bachelor of Science (B.Sc.) in Computer Engineering** | 3,17 / 4,00 |
+| **Bachelor of Arts (B.A.) in Business Administration** | 3,52 / 4,00 |
+| **Gesamt (beide Abschlüsse)** | 3,30 / 4,00 |
 
 ## 🛠️ Technische Kenntnisse
 
