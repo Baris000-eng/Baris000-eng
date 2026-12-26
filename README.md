@@ -12,21 +12,23 @@ Harburg is a district in the south of Hamburg, where my university is also locat
 
 *I turn ideas into working Artificial Intelligence solutions and help people use them with confidence.*
 
-### 🔎 I am looking for a Working Student (Werkstudent) position in Artificial Intelligence (AI) for 20 hours per week
-
-**I am ready to support your Artificial Intelligence (AI) team from Monday, 4 January 2027.**
+### 🔎 Seeking a Part-Time Working Student Position in Artificial Intelligence (AI)
 
 I bring two years of full-time engineering experience in Artificial Intelligence (AI) and Machine Learning (ML): 17 months at Huawei Technologies and 7 months at Yapı Kredi Teknoloji. I have built solutions from the first customer conversation to data preparation, model training, evaluation and deployment. I have also taught others how to use them, and I explain technology clearly to both technical and non-technical people.
 
 [See in detail how I can support your team](#support)
 
-⏰ **Working hours:** 20 hours per week.<br>
-📅 **Duration:** at least 12 months (12+), from Monday, 4 January 2027 to Friday, 31 March 2028.<br>
-🔄 **Extension:** possible beyond Friday, 31 March 2028 if both sides agree.<br>
-🏢 **Working models:** onsite, hybrid and remote; I am open to all of them.<br>
-🗺️ **Preferred working location:** Hamburg, Germany.<br>
-🗣️ **Working languages:** English (C1) and German (B2).<br>
-✅ **Notice period:** none; I can start on Monday, 4 January 2027.
+🎓 **My current studies:** I am a full-time and on-site Master of Science (M.Sc.) student in Data Science at Hamburg University of Technology, currently in my 3rd semester.<br>
+💼 **Position I am looking for:** Artificial Intelligence (AI) Working Student (in German: Werkstudent im Bereich Künstliche Intelligenz, KI).<br>
+🎯 **What I want to do in this position:** I want to build Artificial Intelligence solutions, automate everyday work and help your colleagues adopt new tools.<br>
+⏰ **Weekly working hours:** I can work 20 hours per week. This is the maximum for me as a full-time student, and it is fully possible for me.<br>
+🚀 **First possible working day:** Monday, 4 January 2027.<br>
+📅 **Length of employment:** At least 12 months (12+), until Friday, 31 March 2028.<br>
+🔄 **Contract extension:** Possible after Friday, 31 March 2028 if both sides agree.<br>
+🏢 **Working models I accept:** On-site, hybrid and remote; I am open to all of them.<br>
+🗺️ **Preferred city of work:** Hamburg, Germany.<br>
+🗣️ **Languages I can work in:** English: advanced (C1) and German: fluent (B2).<br>
+✅ **Notice period before I can start:** None.
 
 📧 You are welcome to write to either of my email addresses:<br>
 **Personal email address:** [bariskaplan2000@gmail.com](mailto:bariskaplan2000@gmail.com)<br>
@@ -58,7 +60,7 @@ My two years of full-time experience come from two companies:
 | 📊 **Data analysis and reporting** | Clean, analyse and visualize your data, and prepare clear reports and dashboards. | Carried out Exploratory Data Analysis (EDA) with Python and PySpark; analysed employee churn and identified the ten most important reasons for leaving; worked with Structured Query Language (SQL), Microsoft Power BI and Excel. |
 | ☁️ **Cloud solutions and Proofs of Concept (PoCs)** | Test quickly whether an idea works before your team invests more time and money in it. | Developed, tested and deployed Proofs of Concept on Huawei Cloud ModelArts for customers in Türkiye and abroad; tested Graphics Processing Unit (GPU) and Neural Processing Unit (NPU) configurations; discussed budgeting with customers. |
 | 🎓 **Training for your colleagues** | Prepare and deliver training sessions, guides and presentations, so that everyone can use Artificial Intelligence with confidence. | Delivered three Huawei Cloud Artificial Intelligence bootcamp sessions; hosted two live YouTube sessions; co-led weekly pair-programming and training sessions at Fibabanka; wrote technical articles in English and Turkish. |
-| 🔄 **Change management and Artificial Intelligence (AI) adoption** | Find useful applications together with your departments, support colleagues during the change and collect their questions and feedback. | Translated customer requirements into practical solutions; explained them to technical and non-technical people, including product and project managers; provided onsite and remote customer support in an international environment. |
+| 🔄 **Change management and Artificial Intelligence (AI) adoption** | Find useful applications together with your departments, support colleagues during the change and collect their questions and feedback. | Translated customer requirements into practical solutions; explained them to technical and non-technical people, including product and project managers; provided on-site and remote customer support in an international environment. |
 
 **How I work:** I work in a structured and independent way, take ownership and bring in new ideas. I have used Scrum, Jira, Confluence and Notion to plan tasks, follow progress and document results.
 
@@ -105,23 +107,25 @@ My two years of full-time experience come from two companies:
 
 ## 🔎 I Am Looking for a Working Student (Werkstudent) Position
 
-> **I am looking for a Working Student (Werkstudent) position in Artificial Intelligence (AI) in Hamburg, Germany. I am available for 20 hours per week, for at least 12 months (12+), from Monday, 4 January 2027 until Friday, 31 March 2028. I am flexible and can extend this period even further if both sides agree.**
+> **I am currently a full-time student and can work 20 hours per week alongside my studies. I would like to use my engineering experience to build Artificial Intelligence (AI) solutions, automate everyday work and help your colleagues adopt new tools.**
 
 | | |
 |---|---|
-| 💼 **Position** | Working Student (Werkstudent). |
-| 🤖 **Fields** | Artificial Intelligence (AI), Generative Artificial Intelligence, Machine Learning (ML), Data Science, automation, and Artificial Intelligence adoption and enablement. |
-| 📍 **My place of residence** | Harburg, Hamburg (21073) \| Germany. |
-| 🗺️ **Preferred working location** | Hamburg, Germany. |
-| ⏰ **Working hours** | 20 hours per week. |
+| 🎓 **My current studies** | I am a full-time and on-site Master of Science (M.Sc.) student in Data Science at Hamburg University of Technology, currently in my 3rd semester. |
+| 📘 **Expected end of studies** | Friday, 31 March 2028. |
+| 💼 **Position I am looking for** | Artificial Intelligence (AI) Working Student (in German: Werkstudent im Bereich Künstliche Intelligenz, KI). |
+| 🤖 **Fields I am interested in** | Artificial Intelligence (AI), Generative Artificial Intelligence, Machine Learning (ML), Data Science, automation, and Artificial Intelligence adoption and enablement. |
+| 🎯 **What I want to do in this position** | I want to build Artificial Intelligence solutions, automate everyday work and help your colleagues adopt new tools. |
+| ⏰ **Weekly working hours** | I can work 20 hours per week. This is the maximum for me as a full-time student, and it is fully possible for me. |
 | 🚀 **First possible working day** | Monday, 4 January 2027. |
 | 🏁 **Last planned working day** | Friday, 31 March 2028. |
-| 📅 **Duration** | At least 12 months (12+): almost 15 months in total. |
-| 🔄 **Extension** | Possible beyond Friday, 31 March 2028 if both sides agree; I am flexible. |
-| 🎓 **Expected end of studies** | Friday, 31 March 2028. |
-| 🏢 **Working models** | Onsite, hybrid and remote; I am open to all of them. |
-| ✅ **Notice period** | None. |
-| 🗣️ **Working languages** | English: advanced (C1) and German: fluent (B2). |
+| 📅 **Length of employment** | At least 12 months (12+), almost 15 months in total. |
+| 🔄 **Contract extension** | Possible after Friday, 31 March 2028 if both sides agree. |
+| 🏢 **Working models I accept** | On-site, hybrid and remote; I am open to all of them. |
+| 🗺️ **Preferred city of work** | Hamburg, Germany. |
+| 📍 **My place of residence** | Harburg, Hamburg (21073) \| Germany. |
+| 🗣️ **Languages I can work in** | English: advanced (C1) and German: fluent (B2). |
+| ✅ **Notice period before I can start** | None. |
 
 If you have a suitable position, please write to my [personal email address](mailto:bariskaplan2000@gmail.com) or my [Koç University email address](mailto:bkaplan18@ku.edu.tr), or contact me on [LinkedIn](https://www.linkedin.com/in/baris-kaplan-896652175/).
 
@@ -362,8 +366,8 @@ flowchart LR
 ## 🎓 Education
 
 **Hamburg University of Technology (Technische Universität Hamburg, TUHH), Hamburg, Germany** | 2025 – 2028
-- Master of Science (M.Sc.) in Data Science, full-time
-- Third semester (winter semester 2026/2027)
+- Master of Science (M.Sc.) in Data Science, full-time and on-site
+- 3rd semester (winter semester 2026/2027)
 
 **Koç University (Koç Üniversitesi), Istanbul, Türkiye** | 2018 – 2023
 - Double bachelor's degree (undergraduate), Grade Point Average (GPA): 3.30 / 4.00
@@ -463,20 +467,25 @@ flowchart LR
 
 ## 🌟 Non-Technical Skills
 
-| Category | Skills |
-|---|---|
-| **Artificial Intelligence (AI) adoption and change management** | Change management, Artificial Intelligence enablement, transformation and adoption, digital transformation, employee engagement, workflow transformation, user enablement |
-| **Training and knowledge transfer** | Bootcamps, workshops, live sessions, training materials, guides, e-learning formats, pair-programming sessions, explaining technology to non-technical people |
-| **Communication and presentation** | Technical presentations, demonstrations, public speaking, technical writing, internal communication, content for different target groups |
-| **Content creation** | Text, image and video content with Generative Artificial Intelligence, articles, marketing content |
-| **Customer and stakeholder management** | Customer consulting, onsite and remote customer support, stakeholder management, customer-first approach |
-| **Business and strategy** | Requirements analysis, use case analysis and implementation, solution architecture, Proofs of Concept (PoCs), budgeting discussions, process improvement and standardization |
-| **Market research and marketing** | Market and competitor research; analysis of Strengths, Weaknesses, Opportunities and Threats (SWOT); analysis of Political, Economic, Social, Technological, Environmental and Legal factors (PESTEL); digital marketing Key Performance Indicators (KPIs); customer outreach |
-| **Research** | Literature reviews, academic writing, analysis of scientific papers, technology evaluation, feasibility assessment, experimentation |
-| **Project work** | Agile methods, Scrum, Kanban, sprint planning, progress tracking, technical documentation |
-| **Teamwork** | Cross-functional teamwork, international collaboration, code reviews |
-| **Personal strengths** | Creativity, initiative, ownership, structured and independent work, fast learning, bringing in new ideas |
-| **Languages** | English: advanced (C1), German: fluent (B2), French: beginner (A1), Turkish: native |
+I combine an engineering background with a second degree in Business Administration. This helps me connect technology, people and business goals.
+
+| Area | My skills | Where I have used them |
+|---|---|---|
+| 🔄 **Change management and Artificial Intelligence (AI) adoption** | Change management, enablement, digital transformation, workflow transformation, employee engagement, user enablement, promoting digital tools | Showed customers and users at Huawei how to use new tools through bootcamps, demonstrations and live sessions. |
+| 🎓 **Training and knowledge transfer** | Bootcamps, workshops, training materials, guides, e-learning formats, pair programming, explaining technology to non-technical people | Delivered three bootcamp sessions at Huawei and co-led weekly training and pair-programming sessions at Fibabanka. |
+| 🎤 **Presentation and public speaking** | Technical presentations, product demonstrations, live talks, adapting content to the audience | Hosted two live YouTube sessions at Huawei, one of them with Selçuk University, and gave two talks on anomaly detection at Fibabanka. |
+| ✍️ **Writing and documentation** | Technical writing, academic writing, internal communication, clear documentation in English and Turkish | Published ten articles on Medium, wrote scientific papers and project reports at university, and documented work in Confluence and Notion. |
+| 🎨 **Content creation and media** | Text, image, video and podcast content, marketing content, visual presentation design | Created content for the local and global marketing teams of Huawei Cloud; updated the website and helped produce podcasts with professors at the Koç University Artificial Intelligence Lab. |
+| 🤝 **Customer and stakeholder management** | Customer consulting, on-site and remote support, stakeholder communication, customer-first approach, budgeting discussions | Worked directly with Huawei customers in Türkiye and abroad, and with product and project managers. |
+| 🧭 **Business analysis and strategy** | Requirements analysis, use case analysis and implementation, solution architecture, feasibility assessment, planning of Proofs of Concept (PoCs), process improvement and standardization | Turned customer needs into practical solutions at Huawei and completed a second bachelor's degree (undergraduate) in Business Administration. |
+| 📈 **Market research, sales and marketing** | Market and competitor research; analysis of Strengths, Weaknesses, Opportunities and Threats (SWOT); analysis of Political, Economic, Social, Technological, Environmental and Legal factors (PESTEL); Key Performance Indicators (KPIs); customer outreach | Researched the markets in Portugal and Spain and contacted potential customers at Dimo; analysed competitors and company acquisitions at Aktek Bilişim. |
+| 🔬 **Research and critical thinking** | Literature reviews, analysis of scientific papers, technology evaluation, experimentation, design of user studies | Analysed scientific papers with Prof. Dr. Gülşen Eryiğit of Istanbul Technical University while at Yapı Kredi Teknoloji; designed a user study for a movie recommender at Hamburg University of Technology. |
+| 🗂️ **Project and time management** | Agile methods, Scrum, Kanban, sprint planning, setting priorities, progress tracking | Planned and tracked work with Scrum and Jira at Yapı Kredi Teknoloji and with Scrum and Kanban boards at Insumo. |
+| 👥 **Leadership and teamwork** | Taking the lead, cross-functional teamwork, code reviews, international collaboration | Led an employee churn analysis at Fibabanka; developed software in student teams, including my graduation project. |
+| 🔍 **Quality and user focus** | Attention to detail, structured testing, clear defect reports, understanding user needs | Tested an iOS application at Insumo, reported defects and documented weaknesses in the User Experience (UX). |
+| 🧩 **Problem-solving and persistence** | Analytical thinking, breaking down complex problems, continuous learning | Solved more than 300 programming problems on LeetCode and earned its 50 Days Badge in 2022. |
+| 🌱 **Personal strengths** | Creativity, bringing in new ideas, initiative, ownership, independent and structured work, fast learning, flexibility | Worked in research, engineering, testing, marketing and strategy roles across seven companies. |
+| 🌍 **Languages and intercultural communication** | English: advanced (C1), German: fluent (B2), French: beginner (A1), Turkish: native | Studied and worked in Türkiye, supported international customers and now study in Germany. |
 
 ---
 
