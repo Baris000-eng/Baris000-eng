@@ -1,289 +1,7 @@
-<a id="english"></a>
+<p align="center"><b>🌐 English | Deutsch</b></p>
 
-<div align="center">
-
-<a href="#english"><img alt="English" src="https://img.shields.io/badge/✓_English-1F6FEB?style=for-the-badge" height="36"></a>
-&nbsp;
-<a href="#deutsch"><img alt="Deutsch" src="https://img.shields.io/badge/Deutsch-8B949E?style=for-the-badge" height="36"></a>
-
-</div>
-
-# 👋 Hi, I am Barış Kaplan
-
-**Artificial Intelligence (AI) and Machine Learning (ML) Engineer**<br>
-**Master of Science (M.Sc.) student in Data Science at Hamburg University of Technology (Technische Universität Hamburg, TUHH)**
-
-<a href="mailto:bariskaplan2000@gmail.com"><img alt="Email (Personal)" src="https://img.shields.io/badge/Email_(Personal)-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-<a href="https://www.linkedin.com/in/baris-kaplan-896652175/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
-<a href="https://baris000-eng.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=githubpages&logoColor=white"></a>
-<a href="https://github.com/Baris000-eng"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-<a href="https://medium.com/@bkaplan18"><img alt="Medium" src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white"></a>
-<a href="https://leetcode.com/Baris000-eng/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"></a>
-<a href="https://www.hackerrank.com/bkaplan18"><img alt="HackerRank" src="https://img.shields.io/badge/HackerRank-00A551?style=for-the-badge&logo=hackerrank&logoColor=white"></a>
-<a href="mailto:bkaplan18@ku.edu.tr"><img alt="Email (Koç University)" src="https://img.shields.io/badge/Email_(Koç_University)-7F1D1D?style=for-the-badge"></a>
-
-I turn ideas into working AI solutions and help people use them with confidence.
-
-Before my master's degree, I worked full-time as an engineer for two years. At **Huawei Technologies** (17 months), I developed AI solutions and Proofs of Concept (PoCs) for customers in Türkiye and abroad. I was involved from the first conversation about their needs to data preparation, model training, evaluation and deployment. At **Yapı Kredi Teknoloji** (7 months), I developed models that read Turkish banking documents and extract the important information.
-
-My main areas are generative AI, Large Language Models (LLMs), AI agents, document AI and computer vision. I also like sharing what I know: I have taught bootcamps, hosted live sessions and written technical articles. With degrees in Computer Engineering and Business Administration, I can explain technology clearly to both technical and non-technical people.
-
-**My clear focus and career goal is Artificial Intelligence (AI).** I am now looking for a working student position in which I can build AI solutions, automate everyday work with AI and help colleagues adopt new AI tools.
-
-## 🔎 Looking for a Working Student Position in Artificial Intelligence (AI)
-
-> **At a glance:** AI working student · 20 hours per week · Hamburg · available from 4 January 2027 · two years of full-time AI experience
-
-### 💼 1. Position
-
-| | |
-|---|---|
-| **Desired position** | Working Student in Artificial Intelligence (AI) / Werkstudent im Bereich Künstliche Intelligenz (KI) |
-| **Type of employment** | Part-time, alongside my master's studies |
-| **Number of weekly working hours possible** | 20 hours |
-| **Work permit** | Yes, German residence permit for study purposes (§ 16b AufenthG), which permits working student employment of 20 hours per week |
-
-### 🎯 2. Tasks I Would Like to Work On
-
-| Field | Example tasks |
-|---|---|
-| **Generative Artificial Intelligence (AI) and Large Language Models (LLMs)** | Build chatbots and assistants that answer questions from company documents |
-| **AI agents and automation** | Use AI to automate repeated work such as summaries, reports and the sorting of requests |
-| **Machine learning and data science** | Prepare data and train, test and compare models |
-| **Document AI and computer vision** | Extract information from documents, images and videos |
-| **AI adoption** | Prepare guides and training sessions, and help colleagues use new AI tools |
-
-### 📅 3. Availability
-
-| | |
-|---|---|
-| **Earliest start date** | Monday, 4 January 2027 |
-| **Notice period** | None |
-| **Minimum duration** | 12 months |
-| **Planned end date** | Friday, 31 March 2028 (almost 15 months in total) |
-| **Contract extension** | Possible after 31 March 2028, if both sides agree |
-
-### 📍 4. Working Location
-
-| | |
-|---|---|
-| **Place of residence** | 21073 Hamburg (Harburg), Germany |
-| **Preferred working location** | Hamburg |
-| **Other possible working locations** | Kiel, Lübeck, Schwerin, Bremen, Hannover and Berlin |
-
-### 🏢 5. Working Modes
-
-| Working location | On-site | Hybrid | Remote |
-|---|:---:|:---:|:---:|
-| **Hamburg** | ✅ | ✅ | ✅ |
-| **Kiel, Lübeck, Schwerin, Bremen, Hannover** | ✅ | ✅ | ✅ |
-| **Berlin** | ❌ | ❌ | ✅ with occasional office visits |
-
-### 🎓 6. Current Studies
-
-| | |
-|---|---|
-| **University** | Hamburg University of Technology (Technische Universität Hamburg, TUHH) |
-| **Degree program** | Master of Science (M.Sc.) in Data Science |
-| **Student status** | Enrolled full-time and on-site |
-| **Current semester** | 3rd semester (winter semester 2026/2027) |
-| **Expected graduation** | 31 March 2028 |
-
-### 🧠 7. Experience and Main Technologies
-
-| | |
-|---|---|
-| **Full-time experience** | Two years: Huawei Technologies (17 months) and Yapı Kredi Teknoloji (7 months) |
-| **Internships** | Six internships in Artificial Intelligence (AI), big data, software development, testing and business |
-| **Programming** | Python, SQL, Java |
-| **AI and machine learning** | PyTorch, Hugging Face, scikit-learn |
-| **Large Language Models (LLMs) and agents** | LangGraph, Model Context Protocol (MCP), Retrieval-Augmented Generation (RAG), Dify, n8n |
-| **Backend and tools** | FastAPI, Flask, Docker, Git |
-
-### 🗣️ 8. Languages
-
-| Language | Level |
-|---|---|
-| **English** | Advanced (C1) |
-| **German** | Upper intermediate (B2) |
-| **Turkish** | Native |
-| **French** | Beginner (A1) |
-
-### 📧 9. Contact
-
-| | |
-|---|---|
-| **Email** | [bariskaplan2000@gmail.com](mailto:bariskaplan2000@gmail.com) |
-| **LinkedIn** | [baris-kaplan-896652175](https://www.linkedin.com/in/baris-kaplan-896652175/) |
-| **Phone number** | Available on request by email |
-
-## 🤝 How I Can Support Your Team
-
-| Area | What I have done |
-|---|---|
-| **Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG)** | Developed a complete RAG pipeline, built a question answering system for long meeting documents, and compared Mistral 7B, Llama 2 and Llama 3.1 |
-| **Agents and automation** | Built multi-agent and Model Context Protocol (MCP) projects, co-developed a career coach agent with Dify and n8n, and automated meeting notes and summaries |
-| **Document Artificial Intelligence (AI)** | Fine-tuned the Donut Transformer for Turkish banking documents and improved extraction accuracy by about 5% |
-| **Computer vision** | Trained YOLO models and developed a desktop application for video analysis |
-| **Training and AI adoption** | Delivered three bootcamp sessions, hosted two live YouTube sessions, and advised customers in Türkiye and abroad |
-
-## 🚀 Featured Projects
-
-**[Artificial Intelligence (AI) Assistant for Material Orders](https://github.com/Baris000-eng/AI_Assistant_Project)**<br>
-Turns free-text order messages into a validated order list. The Large Language Model (LLM) extracts the data, Python checks and calculates, and unclear orders lead to a question instead of a guess.<br>
-`Python` `Groq` `Pydantic` `pytest`
-
-**[Model Context Protocol (MCP) Documentation Search Server and Assistant](https://github.com/Baris000-eng/MCP_Documentation_Search_Server_and_AI_Assistant_Project)**<br>
-Lets AI tools such as Claude Code and Cursor search project documentation. It is read-only and returns short, ranked sections to save tokens.<br>
-`Python` `MCP` `BM25` `Pydantic` `pytest`
-
-**[LangGraph Multi-Agent Question Answering and Coding](https://github.com/Baris000-eng/LangGraph_Multi_AI_Agent_Question_Answering_and_Coding_Project)**<br>
-A router chooses a specialist agent, and a reviewer checks the answer and can send it back once for improvement.<br>
-`Python` `LangGraph` `Groq` `pytest`
-
-**[Real-Time Taxi Fleet Monitoring](https://github.com/Baris000-eng/Real_Time_Traffic_Monitoring_App)** (team project)<br>
-Processes location data of more than 10,000 taxis and shows speed, distance and violations on a live map.<br>
-`Kafka` `Flink` `Redis` `PostgreSQL` `Docker`
-
-**[Medical Image Analysis](https://github.com/Baris000-eng/Medical_Image_Analysis)**<br>
-Segments eye vessels and colon tissue, and classifies images with a Convolutional Neural Network (CNN).<br>
-`Python` `PyTorch` `OpenCV`
-
-**[Human-Centric AI Projects](https://github.com/Baris000-eng/HCAI-PBL-Projects)** (TUHH course projects)<br>
-Covers explainable models, active learning and a movie recommender that learns from user preferences.<br>
-`Python` `Django` `scikit-learn`
-
-More projects: [Natural Language Processing (NLP) notebooks](https://github.com/Baris000-eng/NLP_Coding_Works_and_Projects) · [Text-to-speech with WebGPU](https://github.com/Baris000-eng/GPU_Programming_TTS_Inference_Interface) · [Text summarization app](https://github.com/Baris000-eng/Streamlit_Powered_Text_Summarization_App) · [FastAPI projects](https://github.com/Baris000-eng/FastAPI-Projects) · [University projects](https://github.com/Baris000-eng/My_University_Projects)
-
-## 💼 Experience
-
-**Artificial Intelligence (AI) and Machine Learning (ML) Engineer, Huawei Technologies** | April 2024 – August 2025
-- Developed and deployed AI solutions and cloud-based Proofs of Concept (PoCs) for customers in Türkiye and abroad
-- Built a Visual Question Answering (VQA) system for long customer-meeting documents
-- Automated meeting notes, summaries and live translated captions with Python and Gemini
-- Created text, image and video content with generative AI for local and global marketing teams
-
-**Assistant Natural Language Processing (NLP) Research and Development (R&D) Engineer, Yapı Kredi Teknoloji** | September 2023 – March 2024
-- Fine-tuned the Donut Transformer to read Turkish banking documents
-- Compared Mistral 7B and Llama 2, and integrated Llama 2 into information extraction
-- Worked on Named Entity Recognition (NER) and document classification
-
-**Internships** | 2021 – 2023
-- **Fibabanka:** Machine Learning Operations (MLOps) and big data; automated five daily jobs with Airflow and analyzed employee churn
-- **OBSS:** Java development with Spring Boot and React
-- **Aktek Bilişim:** Turkish NLP and chatbot backend development, followed by market research on AI software
-- **Insumo and Dimo:** Software testing at Insumo and international market research at Dimo
-
-## 🎓 Education
-
-- **Master of Science (M.Sc.) in Data Science**, Hamburg University of Technology | 2025 – 2028, currently in the 3rd semester
-- **Double major**, Koç University, Istanbul | 2018 – 2023
-
-| Degree | Grade Point Average (GPA) |
-|---|---|
-| **Bachelor of Science (B.Sc.) in Computer Engineering** | 3.17 / 4.00 |
-| **Bachelor of Arts (B.A.) in Business Administration** | 3.52 / 4.00 |
-| **Overall (both degrees)** | 3.30 / 4.00 |
-
-## 🛠️ Technical Skills
-
-**My focus is Artificial Intelligence (AI).** Each block shows what I do, which tools I use and where I have used them.
-
-### 💻 Programming Languages
-
-Python is my main language for AI, automation and backend development. I use SQL for data and Java for web applications.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![C](https://img.shields.io/badge/C-5C6BC0?style=for-the-badge&logo=c&logoColor=white)
-
-> 📌 **Used in:** Huawei, Yapı Kredi Teknoloji, OBSS and university projects
-
-### ✨ Generative Artificial Intelligence (AI) and Large Language Models (LLMs)
-
-I build assistants that answer questions from documents with Retrieval-Augmented Generation (RAG). I also connect applications to models through LLM Application Programming Interfaces (APIs), fine-tune and compare models, and create images and videos from text with Stable Diffusion (text-to-image) and HunyuanVideo (text-to-video).
-
-![LLMs](https://img.shields.io/badge/LLMs-6D28D9?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG-0F766E?style=for-the-badge) ![LLM APIs](https://img.shields.io/badge/LLM_APIs-BE185D?style=for-the-badge) ![OpenAI](https://img.shields.io/badge/OpenAI-10A37F?style=for-the-badge) ![Llama](https://img.shields.io/badge/Llama-0467DF?style=for-the-badge&logo=meta&logoColor=white) ![Mistral](https://img.shields.io/badge/Mistral-FA520F?style=for-the-badge&logo=mistralai&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) ![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white) ![Stable Diffusion](https://img.shields.io/badge/Stable_Diffusion-7B2CBF?style=for-the-badge) ![HunyuanVideo](https://img.shields.io/badge/HunyuanVideo-0052D9?style=for-the-badge)
-
-> 📌 **Used in:** Huawei and the [AI Assistant for Material Orders](https://github.com/Baris000-eng/AI_Assistant_Project)
-
-### 🤖 AI Agents and Automation
-
-I build agents that share tasks, check each other's work and use tools safely. The Model Context Protocol (MCP) connects AI tools with documents and data.
-
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white) ![Dify](https://img.shields.io/badge/Dify-0033FF?style=for-the-badge&logo=dify&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-
-> 📌 **Used in:** Huawei, the [LangGraph project](https://github.com/Baris000-eng/LangGraph_Multi_AI_Agent_Question_Answering_and_Coding_Project) and the [MCP project](https://github.com/Baris000-eng/MCP_Documentation_Search_Server_and_AI_Assistant_Project)
-
-### 🧠 Machine Learning (ML) and Deep Learning
-
-I prepare data, train and fine-tune models, and measure their quality with suitable metrics.
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
-> 📌 **Used in:** Huawei, Yapı Kredi Teknoloji and [Medical Image Analysis](https://github.com/Baris000-eng/Medical_Image_Analysis)
-
-### 👁️ Computer Vision and Document AI
-
-I detect objects and movements in images and videos. I also extract information from documents, with and without Optical Character Recognition (OCR).
-
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) ![YOLO](https://img.shields.io/badge/YOLO-00A3A3?style=for-the-badge) ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=mediapipe&logoColor=white) ![Donut Transformer](https://img.shields.io/badge/Donut_Transformer-B45309?style=for-the-badge) ![Tesseract OCR](https://img.shields.io/badge/Tesseract_OCR-4B5563?style=for-the-badge)
-
-> 📌 **Used in:** Huawei, Yapı Kredi Teknoloji and [Real-Time Hand Detection](https://github.com/Baris000-eng/hand_detection)
-
-### ⚙️ Backend, Web and Desktop Applications
-
-I turn models and ideas into Application Programming Interfaces (APIs) and web applications. I also develop desktop applications with a Graphical User Interface (GUI) in Python (PyQt5, Tkinter) and Java (Swing).
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-3BABC3?style=for-the-badge&logo=flask&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) ![PyQt5](https://img.shields.io/badge/PyQt5-41CD52?style=for-the-badge&logo=qt&logoColor=white) ![Tkinter](https://img.shields.io/badge/Tkinter-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Java Swing](https://img.shields.io/badge/Java_Swing-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
-
-> 📌 **Used in:** Huawei, Yapı Kredi Teknoloji, OBSS, [University Projects](https://github.com/Baris000-eng/My_University_Projects) and [FastAPI Projects](https://github.com/Baris000-eng/FastAPI-Projects)
-
-### 📊 Databases and Big Data
-
-I store and query data, process live data streams and automate daily data jobs.
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white) ![Apache Flink](https://img.shields.io/badge/Apache_Flink-E6526F?style=for-the-badge&logo=apacheflink&logoColor=white)
-
-> 📌 **Used in:** Fibabanka and [Real-Time Taxi Fleet Monitoring](https://github.com/Baris000-eng/Real_Time_Traffic_Monitoring_App)
-
-### ☁️ Cloud and Development Tools
-
-I train and deploy models in the cloud, package applications in containers and manage code with version control.
-
-![Huawei Cloud](https://img.shields.io/badge/Huawei_Cloud-C7000B?style=for-the-badge&logo=huawei&logoColor=white) ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge) ![Amazon Web Services](https://img.shields.io/badge/Amazon_Web_Services-FF9900?style=for-the-badge) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F03C2E?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-
-> 📌 **Used in:** Huawei, including Proofs of Concept (PoCs) for customers, and [Real-Time Taxi Fleet Monitoring](https://github.com/Baris000-eng/Real_Time_Traffic_Monitoring_App) with Docker and Microsoft Azure
-
-### 🗂️ Office, Reporting and Teamwork
-
-I create reports and presentations, plan tasks and document results so that everyone can follow them.
-
-![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge) ![Microsoft PowerPoint](https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=for-the-badge) ![Microsoft 365](https://img.shields.io/badge/Microsoft_365-0078D4?style=for-the-badge) ![Google Workspace](https://img.shields.io/badge/Google_Workspace-4285F4?style=for-the-badge) ![Power BI](https://img.shields.io/badge/Power_BI-C28F00?style=for-the-badge) ![Canva](https://img.shields.io/badge/Canva-00A6AC?style=for-the-badge) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white) ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
-
-> 📌 **Used in:** Huawei and Yapı Kredi Teknoloji
-
-## 📜 Certifications, Articles and Live Talk
-
-- **Certifications:** Huawei Certified Cloud Developer Professional (AI) and Associate (AI, Big Data, Tech Essentials)
-- **Articles:** [Building a text extraction pipeline](https://medium.com/huawei-developers/%EF%B8%8Fimplementation-of-an-end-to-end-text-extraction-pipeline-using-huawei-clouds-optical-character-48ff079400a9) · [How Stable Diffusion settings change the result](https://medium.com/huawei-developers/%EF%B8%8Fwhat-is-stable-diffusion-how-pipe-parameters-influence-the-outcome-of-stable-diffusion-inference-f59cdff9e2c6) · [ModelArts compared with SageMaker](https://medium.com/huawei-developers/cloud-ai-smackdown-huawei-cloud-modelarts-vs-aws-sagemaker-67e30dcab14a) · [All articles](https://medium.com/@bkaplan18)
-- **Live talk:** [AI and its application areas](https://www.youtube.com/live/3m7KuZ_7W78), with Selçuk University (in Turkish)
-
----
-
-📫 Do you have a suitable position? I look forward to your [email](mailto:bariskaplan2000@gmail.com) or your message on [LinkedIn](https://www.linkedin.com/in/baris-kaplan-896652175/).
-
-<br>
-
----
-
-<a id="deutsch"></a>
-
-<div align="center">
-
-<a href="#english"><img alt="English" src="https://img.shields.io/badge/English-8B949E?style=for-the-badge" height="36"></a>
-&nbsp;
-<a href="#deutsch"><img alt="Deutsch" src="https://img.shields.io/badge/✓_Deutsch-1F6FEB?style=for-the-badge" height="36"></a>
-
-</div>
+<details name="language">
+<summary><h2>🇩🇪 Deutsch</h2></summary>
 
 # 👋 Hallo, ich bin Barış Kaplan
 
@@ -547,3 +265,273 @@ Ich erstelle Berichte und Präsentationen, plane Aufgaben und dokumentiere Ergeb
 ---
 
 📫 Haben Sie eine passende Stelle? Ich freue mich auf Ihre [E-Mail](mailto:bariskaplan2000@gmail.com) oder Ihre Nachricht auf [LinkedIn](https://www.linkedin.com/in/baris-kaplan-896652175/).
+
+</details>
+
+<details name="language" open>
+<summary><h2>🇬🇧 English</h2></summary>
+
+# 👋 Hi, I am Barış Kaplan
+
+**Artificial Intelligence (AI) and Machine Learning (ML) Engineer**<br>
+**Master of Science (M.Sc.) student in Data Science at Hamburg University of Technology (TUHH)**
+
+<a href="mailto:bariskaplan2000@gmail.com"><img alt="Email (Personal)" src="https://img.shields.io/badge/Email_(Personal)-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="https://www.linkedin.com/in/baris-kaplan-896652175/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
+<a href="https://baris000-eng.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=githubpages&logoColor=white"></a>
+<a href="https://github.com/Baris000-eng"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://medium.com/@bkaplan18"><img alt="Medium" src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white"></a>
+<a href="https://leetcode.com/Baris000-eng/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"></a>
+<a href="https://www.hackerrank.com/bkaplan18"><img alt="HackerRank" src="https://img.shields.io/badge/HackerRank-00A551?style=for-the-badge&logo=hackerrank&logoColor=white"></a>
+<a href="mailto:bkaplan18@ku.edu.tr"><img alt="Email (Koç University)" src="https://img.shields.io/badge/Email_(Koç_University)-7F1D1D?style=for-the-badge"></a>
+
+I turn ideas into working AI solutions and help people use them with confidence.
+
+Before my master's degree, I worked full-time as an engineer for two years. At **Huawei Technologies** (17 months), I developed AI solutions and Proofs of Concept (PoCs) for customers in Türkiye and abroad. I was involved from the first conversation about their needs to data preparation, model training, evaluation and deployment. At **Yapı Kredi Teknoloji** (7 months), I developed models that read Turkish banking documents and extract the important information.
+
+My main areas are generative AI, Large Language Models (LLMs), AI agents, document AI and computer vision. I also like sharing what I know: I have taught bootcamps, hosted live sessions and written technical articles. With degrees in Computer Engineering and Business Administration, I can explain technology clearly to both technical and non-technical people.
+
+**My clear focus and career goal is Artificial Intelligence (AI).** I am now looking for a working student position in which I can build AI solutions, automate everyday work with AI and help colleagues adopt new AI tools.
+
+## 🔎 Looking for a Working Student Position in Artificial Intelligence (AI)
+
+> **At a glance:** AI working student · 20 hours per week · Hamburg · available from 4 January 2027 · two years of full-time AI experience
+
+### 💼 1. Position
+
+| | |
+|---|---|
+| **Desired position** | Working Student in Artificial Intelligence (AI) |
+| **Type of employment** | Part-time, alongside my master's studies |
+| **Number of weekly working hours possible** | 20 hours |
+| **Work permit** | Yes, German residence permit for study purposes (§ 16b AufenthG), which permits working student employment of 20 hours per week |
+
+### 🎯 2. Tasks I Would Like to Work On
+
+| Field | Example tasks |
+|---|---|
+| **Generative Artificial Intelligence (AI) and Large Language Models (LLMs)** | Build chatbots and assistants that answer questions from company documents |
+| **AI agents and automation** | Use AI to automate repeated work such as summaries, reports and the sorting of requests |
+| **Machine learning and data science** | Prepare data and train, test and compare models |
+| **Document AI and computer vision** | Extract information from documents, images and videos |
+| **AI adoption** | Prepare guides and training sessions, and help colleagues use new AI tools |
+
+### 📅 3. Availability
+
+| | |
+|---|---|
+| **Earliest start date** | Monday, 4 January 2027 |
+| **Notice period** | None |
+| **Minimum duration** | 12 months |
+| **Planned end date** | Friday, 31 March 2028 (almost 15 months in total) |
+| **Contract extension** | Possible after 31 March 2028, if both sides agree |
+
+### 📍 4. Working Location
+
+| | |
+|---|---|
+| **Place of residence** | 21073 Hamburg (Harburg), Germany |
+| **Preferred working location** | Hamburg |
+| **Other possible working locations** | Kiel, Lübeck, Schwerin, Bremen, Hannover and Berlin |
+
+### 🏢 5. Working Modes
+
+| Working location | On-site | Hybrid | Remote |
+|---|:---:|:---:|:---:|
+| **Hamburg** | ✅ | ✅ | ✅ |
+| **Kiel, Lübeck, Schwerin, Bremen, Hannover** | ✅ | ✅ | ✅ |
+| **Berlin** | ❌ | ❌ | ✅ with occasional office visits |
+
+### 🎓 6. Current Studies
+
+| | |
+|---|---|
+| **University** | Hamburg University of Technology (TUHH) |
+| **Degree program** | Master of Science (M.Sc.) in Data Science |
+| **Student status** | Enrolled full-time and on-site |
+| **Current semester** | 3rd semester (winter semester 2026/2027) |
+| **Expected graduation** | 31 March 2028 |
+
+### 🧠 7. Experience and Main Technologies
+
+| | |
+|---|---|
+| **Full-time experience** | Two years: Huawei Technologies (17 months) and Yapı Kredi Teknoloji (7 months) |
+| **Internships** | Six internships in Artificial Intelligence (AI), big data, software development, testing and business |
+| **Programming** | Python, SQL, Java |
+| **AI and machine learning** | PyTorch, Hugging Face, scikit-learn |
+| **Large Language Models (LLMs) and agents** | LangGraph, Model Context Protocol (MCP), Retrieval-Augmented Generation (RAG), Dify, n8n |
+| **Backend and tools** | FastAPI, Flask, Docker, Git |
+
+### 🗣️ 8. Languages
+
+| Language | Level |
+|---|---|
+| **English** | Advanced (C1) |
+| **German** | Upper intermediate (B2) |
+| **Turkish** | Native |
+| **French** | Beginner (A1) |
+
+### 📧 9. Contact
+
+| | |
+|---|---|
+| **Email** | [bariskaplan2000@gmail.com](mailto:bariskaplan2000@gmail.com) |
+| **LinkedIn** | [baris-kaplan-896652175](https://www.linkedin.com/in/baris-kaplan-896652175/) |
+| **Phone number** | Available on request by email |
+
+## 🤝 How I Can Support Your Team
+
+| Area | What I have done |
+|---|---|
+| **Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG)** | Developed a complete RAG pipeline, built a question answering system for long meeting documents, and compared Mistral 7B, Llama 2 and Llama 3.1 |
+| **Agents and automation** | Built multi-agent and Model Context Protocol (MCP) projects, co-developed a career coach agent with Dify and n8n, and automated meeting notes and summaries |
+| **Document Artificial Intelligence (AI)** | Fine-tuned the Donut Transformer for Turkish banking documents and improved extraction accuracy by about 5% |
+| **Computer vision** | Trained YOLO models and developed a desktop application for video analysis |
+| **Training and AI adoption** | Delivered three bootcamp sessions, hosted two live YouTube sessions, and advised customers in Türkiye and abroad |
+
+## 🚀 Featured Projects
+
+**[Artificial Intelligence (AI) Assistant for Material Orders](https://github.com/Baris000-eng/AI_Assistant_Project)**<br>
+Turns free-text order messages into a validated order list. The Large Language Model (LLM) extracts the data, Python checks and calculates, and unclear orders lead to a question instead of a guess.<br>
+`Python` `Groq` `Pydantic` `pytest`
+
+**[Model Context Protocol (MCP) Documentation Search Server and Assistant](https://github.com/Baris000-eng/MCP_Documentation_Search_Server_and_AI_Assistant_Project)**<br>
+Lets AI tools such as Claude Code and Cursor search project documentation. It is read-only and returns short, ranked sections to save tokens.<br>
+`Python` `MCP` `BM25` `Pydantic` `pytest`
+
+**[LangGraph Multi-Agent Question Answering and Coding](https://github.com/Baris000-eng/LangGraph_Multi_AI_Agent_Question_Answering_and_Coding_Project)**<br>
+A router chooses a specialist agent, and a reviewer checks the answer and can send it back once for improvement.<br>
+`Python` `LangGraph` `Groq` `pytest`
+
+**[Real-Time Taxi Fleet Monitoring](https://github.com/Baris000-eng/Real_Time_Traffic_Monitoring_App)** (team project)<br>
+Processes location data of more than 10,000 taxis and shows speed, distance and violations on a live map.<br>
+`Kafka` `Flink` `Redis` `PostgreSQL` `Docker`
+
+**[Medical Image Analysis](https://github.com/Baris000-eng/Medical_Image_Analysis)**<br>
+Segments eye vessels and colon tissue, and classifies images with a Convolutional Neural Network (CNN).<br>
+`Python` `PyTorch` `OpenCV`
+
+**[Human-Centric AI Projects](https://github.com/Baris000-eng/HCAI-PBL-Projects)** (TUHH course projects)<br>
+Covers explainable models, active learning and a movie recommender that learns from user preferences.<br>
+`Python` `Django` `scikit-learn`
+
+More projects: [Natural Language Processing (NLP) notebooks](https://github.com/Baris000-eng/NLP_Coding_Works_and_Projects) · [Text-to-speech with WebGPU](https://github.com/Baris000-eng/GPU_Programming_TTS_Inference_Interface) · [Text summarization app](https://github.com/Baris000-eng/Streamlit_Powered_Text_Summarization_App) · [FastAPI projects](https://github.com/Baris000-eng/FastAPI-Projects) · [University projects](https://github.com/Baris000-eng/My_University_Projects)
+
+## 💼 Experience
+
+**Artificial Intelligence (AI) and Machine Learning (ML) Engineer, Huawei Technologies** | April 2024 – August 2025
+- Developed and deployed AI solutions and cloud-based Proofs of Concept (PoCs) for customers in Türkiye and abroad
+- Built a Visual Question Answering (VQA) system for long customer-meeting documents
+- Automated meeting notes, summaries and live translated captions with Python and Gemini
+- Created text, image and video content with generative AI for local and global marketing teams
+
+**Assistant Natural Language Processing (NLP) Research and Development (R&D) Engineer, Yapı Kredi Teknoloji** | September 2023 – March 2024
+- Fine-tuned the Donut Transformer to read Turkish banking documents
+- Compared Mistral 7B and Llama 2, and integrated Llama 2 into information extraction
+- Worked on Named Entity Recognition (NER) and document classification
+
+**Internships** | 2021 – 2023
+- **Fibabanka:** Machine Learning Operations (MLOps) and big data; automated five daily jobs with Airflow and analyzed employee churn
+- **OBSS:** Java development with Spring Boot and React
+- **Aktek Bilişim:** Turkish NLP and chatbot backend development, followed by market research on AI software
+- **Insumo and Dimo:** Software testing at Insumo and international market research at Dimo
+
+## 🎓 Education
+
+- **Master of Science (M.Sc.) in Data Science**, Hamburg University of Technology | 2025 – 2028, currently in the 3rd semester
+- **Double major**, Koç University, Istanbul | 2018 – 2023
+
+| Degree | Grade Point Average (GPA) |
+|---|---|
+| **Bachelor of Science (B.Sc.) in Computer Engineering** | 3.17 / 4.00 |
+| **Bachelor of Arts (B.A.) in Business Administration** | 3.52 / 4.00 |
+| **Overall (both degrees)** | 3.30 / 4.00 |
+
+## 🛠️ Technical Skills
+
+**My focus is Artificial Intelligence (AI).** Each block shows what I do, which tools I use and where I have used them.
+
+### 💻 Programming Languages
+
+Python is my main language for AI, automation and backend development. I use SQL for data and Java for web applications.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![C](https://img.shields.io/badge/C-5C6BC0?style=for-the-badge&logo=c&logoColor=white)
+
+> 📌 **Used in:** Huawei, Yapı Kredi Teknoloji, OBSS and university projects
+
+### ✨ Generative Artificial Intelligence (AI) and Large Language Models (LLMs)
+
+I build assistants that answer questions from documents with Retrieval-Augmented Generation (RAG). I also connect applications to models through LLM Application Programming Interfaces (APIs), fine-tune and compare models, and create images and videos from text with Stable Diffusion (text-to-image) and HunyuanVideo (text-to-video).
+
+![LLMs](https://img.shields.io/badge/LLMs-6D28D9?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG-0F766E?style=for-the-badge) ![LLM APIs](https://img.shields.io/badge/LLM_APIs-BE185D?style=for-the-badge) ![OpenAI](https://img.shields.io/badge/OpenAI-10A37F?style=for-the-badge) ![Llama](https://img.shields.io/badge/Llama-0467DF?style=for-the-badge&logo=meta&logoColor=white) ![Mistral](https://img.shields.io/badge/Mistral-FA520F?style=for-the-badge&logo=mistralai&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) ![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white) ![Stable Diffusion](https://img.shields.io/badge/Stable_Diffusion-7B2CBF?style=for-the-badge) ![HunyuanVideo](https://img.shields.io/badge/HunyuanVideo-0052D9?style=for-the-badge)
+
+> 📌 **Used in:** Huawei and the [AI Assistant for Material Orders](https://github.com/Baris000-eng/AI_Assistant_Project)
+
+### 🤖 AI Agents and Automation
+
+I build agents that share tasks, check each other's work and use tools safely. The Model Context Protocol (MCP) connects AI tools with documents and data.
+
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white) ![Dify](https://img.shields.io/badge/Dify-0033FF?style=for-the-badge&logo=dify&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+
+> 📌 **Used in:** Huawei, the [LangGraph project](https://github.com/Baris000-eng/LangGraph_Multi_AI_Agent_Question_Answering_and_Coding_Project) and the [MCP project](https://github.com/Baris000-eng/MCP_Documentation_Search_Server_and_AI_Assistant_Project)
+
+### 🧠 Machine Learning (ML) and Deep Learning
+
+I prepare data, train and fine-tune models, and measure their quality with suitable metrics.
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+> 📌 **Used in:** Huawei, Yapı Kredi Teknoloji and [Medical Image Analysis](https://github.com/Baris000-eng/Medical_Image_Analysis)
+
+### 👁️ Computer Vision and Document AI
+
+I detect objects and movements in images and videos. I also extract information from documents, with and without Optical Character Recognition (OCR).
+
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) ![YOLO](https://img.shields.io/badge/YOLO-00A3A3?style=for-the-badge) ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=mediapipe&logoColor=white) ![Donut Transformer](https://img.shields.io/badge/Donut_Transformer-B45309?style=for-the-badge) ![Tesseract OCR](https://img.shields.io/badge/Tesseract_OCR-4B5563?style=for-the-badge)
+
+> 📌 **Used in:** Huawei, Yapı Kredi Teknoloji and [Real-Time Hand Detection](https://github.com/Baris000-eng/hand_detection)
+
+### ⚙️ Backend, Web and Desktop Applications
+
+I turn models and ideas into Application Programming Interfaces (APIs) and web applications. I also develop desktop applications with a Graphical User Interface (GUI) in Python (PyQt5, Tkinter) and Java (Swing).
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-3BABC3?style=for-the-badge&logo=flask&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) ![PyQt5](https://img.shields.io/badge/PyQt5-41CD52?style=for-the-badge&logo=qt&logoColor=white) ![Tkinter](https://img.shields.io/badge/Tkinter-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Java Swing](https://img.shields.io/badge/Java_Swing-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+> 📌 **Used in:** Huawei, Yapı Kredi Teknoloji, OBSS, [University Projects](https://github.com/Baris000-eng/My_University_Projects) and [FastAPI Projects](https://github.com/Baris000-eng/FastAPI-Projects)
+
+### 📊 Databases and Big Data
+
+I store and query data, process live data streams and automate daily data jobs.
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white) ![Apache Flink](https://img.shields.io/badge/Apache_Flink-E6526F?style=for-the-badge&logo=apacheflink&logoColor=white)
+
+> 📌 **Used in:** Fibabanka and [Real-Time Taxi Fleet Monitoring](https://github.com/Baris000-eng/Real_Time_Traffic_Monitoring_App)
+
+### ☁️ Cloud and Development Tools
+
+I train and deploy models in the cloud, package applications in containers and manage code with version control.
+
+![Huawei Cloud](https://img.shields.io/badge/Huawei_Cloud-C7000B?style=for-the-badge&logo=huawei&logoColor=white) ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge) ![Amazon Web Services](https://img.shields.io/badge/Amazon_Web_Services-FF9900?style=for-the-badge) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F03C2E?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+
+> 📌 **Used in:** Huawei, including Proofs of Concept (PoCs) for customers, and [Real-Time Taxi Fleet Monitoring](https://github.com/Baris000-eng/Real_Time_Traffic_Monitoring_App) with Docker and Microsoft Azure
+
+### 🗂️ Office, Reporting and Teamwork
+
+I create reports and presentations, plan tasks and document results so that everyone can follow them.
+
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge) ![Microsoft PowerPoint](https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=for-the-badge) ![Microsoft 365](https://img.shields.io/badge/Microsoft_365-0078D4?style=for-the-badge) ![Google Workspace](https://img.shields.io/badge/Google_Workspace-4285F4?style=for-the-badge) ![Power BI](https://img.shields.io/badge/Power_BI-C28F00?style=for-the-badge) ![Canva](https://img.shields.io/badge/Canva-00A6AC?style=for-the-badge) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white) ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
+
+> 📌 **Used in:** Huawei and Yapı Kredi Teknoloji
+
+## 📜 Certifications, Articles and Live Talk
+
+- **Certifications:** Huawei Certified Cloud Developer Professional (AI) and Associate (AI, Big Data, Tech Essentials)
+- **Articles:** [Building a text extraction pipeline](https://medium.com/huawei-developers/%EF%B8%8Fimplementation-of-an-end-to-end-text-extraction-pipeline-using-huawei-clouds-optical-character-48ff079400a9) · [How Stable Diffusion settings change the result](https://medium.com/huawei-developers/%EF%B8%8Fwhat-is-stable-diffusion-how-pipe-parameters-influence-the-outcome-of-stable-diffusion-inference-f59cdff9e2c6) · [ModelArts compared with SageMaker](https://medium.com/huawei-developers/cloud-ai-smackdown-huawei-cloud-modelarts-vs-aws-sagemaker-67e30dcab14a) · [All articles](https://medium.com/@bkaplan18)
+- **Live talk:** [AI and its application areas](https://www.youtube.com/live/3m7KuZ_7W78), with Selçuk University (in Turkish)
+
+---
+
+📫 Do you have a suitable position? I look forward to your [email](mailto:bariskaplan2000@gmail.com) or your message on [LinkedIn](https://www.linkedin.com/in/baris-kaplan-896652175/).
+
+</details>
