@@ -6,7 +6,7 @@
 <h1>👋 Hi, I am Barış Kaplan</h1>
 
 <b>Artificial Intelligence (AI) and Machine Learning (ML) Engineer</b><br>
-<b>Master of Science (M.Sc.) student in Data Science at Hamburg University of Technology (Technische Universität Hamburg, TUHH)</b>
+<b>Master of Science (M.Sc.) student in Data Science at Hamburg University of Technology (Technische Universität Hamburg - Harburg, TUHH)</b>
 
 <i>I turn ideas into working AI solutions and help people use them with confidence.</i>
 
