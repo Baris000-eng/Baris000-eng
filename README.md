@@ -21,7 +21,7 @@ I am now looking for a working student position in which I can build AI solution
 | **Desired position** | Working Student (Werkstudent) in Artificial Intelligence |
 | **Fields of interest** | Generative AI, AI agents, machine learning, data science, automation, AI adoption |
 | **Type of employment** | Part-time, alongside my studies |
-| **Weekly working hours possible** | 20 hours |
+| **Number of weekly working hours possible** | 20 hours |
 
 **Availability**
 
