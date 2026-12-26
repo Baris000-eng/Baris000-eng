@@ -98,7 +98,7 @@ Segments eye vessels and colon tissue, and classifies images with a convolutiona
 Covers explainable models, active learning and a movie recommender that learns from user preferences.<br>
 `Python` `Django` `scikit-learn`
 
-More: [NLP notebooks](https://github.com/Baris000-eng/NLP_Coding_Works_and_Projects) · [Text-to-speech with WebGPU](https://github.com/Baris000-eng/GPU_Programming_TTS_Inference_Interface) · [Text summarization app](https://github.com/Baris000-eng/Streamlit_Powered_Text_Summarization_App) · [FastAPI projects](https://github.com/Baris000-eng/FastAPI-Projects) · [University projects](https://github.com/Baris000-eng/My_University_Projects)
+More Projects: [NLP notebooks](https://github.com/Baris000-eng/NLP_Coding_Works_and_Projects) · [Text-to-speech with WebGPU](https://github.com/Baris000-eng/GPU_Programming_TTS_Inference_Interface) · [Text summarization app](https://github.com/Baris000-eng/Streamlit_Powered_Text_Summarization_App) · [FastAPI projects](https://github.com/Baris000-eng/FastAPI-Projects) · [University projects](https://github.com/Baris000-eng/My_University_Projects)
 
 ## 💼 Experience
 
