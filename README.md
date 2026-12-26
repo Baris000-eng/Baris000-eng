@@ -303,7 +303,7 @@ I create reports and presentations, plan tasks and document results so that ever
 <h1>👋 Hallo, ich bin Barış Kaplan</h1>
 
 <b>Ingenieur für Künstliche Intelligenz (KI) und Maschinelles Lernen (ML)</b><br>
-<b>Student im Master of Science (M.Sc.) Data Science an der Technischen Universität Hamburg (Hamburg University of Technology, TUHH)</b>
+<b>Student im Master of Science (M.Sc.) Data Science an der Technischen Universität Hamburg - Harburg (Hamburg University of Technology, TUHH)</b>
 
 <i>Ich mache aus Ideen funktionierende KI-Lösungen und helfe Menschen, sie sicher zu nutzen.</i>
 
