@@ -1,58 +1,116 @@
-# Hi, I'm Barış Kaplan 👋
+<div align="center">
 
-### Artificial Intelligence (AI) and Machine Learning (ML) Engineer | Master of Science (M.Sc.) Student in Data Science
+# 👋 Hi, I am Barış Kaplan
 
-**🌍 Languages**
+### Artificial Intelligence (AI) and Machine Learning (ML) Engineer
 
-- **English:** advanced (C1)
-- **German:** fluent (B2)
-- **French:** beginner (A1)
-- **Turkish:** native
+**Master of Science (M.Sc.) Student in Data Science**<br>
+Hamburg University of Technology (Technische Universität Hamburg, TUHH)
 
-**📧 Email Addresses**
+📍 **Place of residence:** Harburg, Hamburg (21073) | Germany<br>
+Harburg is a district in the south of Hamburg, where my university is also located.
 
-- **Personal email address:** [bariskaplan2000@gmail.com](mailto:bariskaplan2000@gmail.com)
-- **Koç University email address:** [bkaplan18@ku.edu.tr](mailto:bkaplan18@ku.edu.tr)
+*I turn ideas into working Artificial Intelligence solutions and help people use them with confidence.*
 
-**🔗 Profiles and Websites**
+### 🔎 I am looking for a Working Student (Werkstudent) position in Artificial Intelligence (AI) for 20 hours per week
 
-- **LinkedIn:** [linkedin.com/in/baris-kaplan-896652175](https://www.linkedin.com/in/baris-kaplan-896652175/)
-- **Medium:** [medium.com/@bkaplan18](https://medium.com/@bkaplan18)
-- **Portfolio website:** [baris000-eng.github.io](https://baris000-eng.github.io/)
-- **LeetCode:** [leetcode.com/Baris000-eng](https://leetcode.com/Baris000-eng/)
-- **HackerRank:** [hackerrank.com/bkaplan18](https://www.hackerrank.com/bkaplan18)
+**I am ready to support your Artificial Intelligence (AI) team from January 2027.**
+
+I bring two years of full-time engineering experience in Artificial Intelligence (AI) and Machine Learning (ML) from Huawei Technologies and Yapı Kredi Teknoloji. I can support your team with Generative Artificial Intelligence, Large Language Models (LLMs), agents and automation, computer vision, document analysis, Python software development, and training for your colleagues.
+
+⏰ **Working hours:** 20 hours per week<br>
+📅 **Duration:** at least 12 months (12+), from Monday, 4 January 2027 to Friday, 31 March 2028<br>
+🔄 **Extension:** possible beyond 31 March 2028 if both sides agree<br>
+🏢 **Working models:** onsite, hybrid and remote, I am open to all of them<br>
+🗺️ **Preferred working location:** Hamburg, Germany<br>
+🗣️ **Working languages:** English (C1) and German (B2)<br>
+✅ **Notice period:** none, I can start on 4 January 2027
+
+📧 You are welcome to write to either of my email addresses:<br>
+**Personal email address:** [bariskaplan2000@gmail.com](mailto:bariskaplan2000@gmail.com)<br>
+**Koç University email address:** [bkaplan18@ku.edu.tr](mailto:bkaplan18@ku.edu.tr)
+
+[See all details about the position I am looking for](#working-student)
+
+</div>
 
 ---
+
+### 🌍 Languages
+
+| Language | Level |
+|---|---|
+| **English** | Advanced (C1) |
+| **German** | Fluent (B2) |
+| **French** | Beginner (A1) |
+| **Turkish** | Native speaker |
+
+### 📧 Contact and Profiles
+
+| Where | Address |
+|---|---|
+| **Personal email address** | [bariskaplan2000@gmail.com](mailto:bariskaplan2000@gmail.com) |
+| **Koç University email address** | [bkaplan18@ku.edu.tr](mailto:bkaplan18@ku.edu.tr) |
+| **Phone number** | Available upon request through either of my email addresses |
+| **LinkedIn** | [linkedin.com/in/baris-kaplan-896652175](https://www.linkedin.com/in/baris-kaplan-896652175/) |
+| **Portfolio website** | [baris000-eng.github.io](https://baris000-eng.github.io/) |
+| **Medium** | [medium.com/@bkaplan18](https://medium.com/@bkaplan18) |
+| **LeetCode** | [leetcode.com/Baris000-eng](https://leetcode.com/Baris000-eng/) |
+| **HackerRank** | [hackerrank.com/bkaplan18](https://www.hackerrank.com/bkaplan18) |
+
+### 📑 On This Page
+
+1. [Working Student position I am looking for](#working-student)
+2. [About me](#about-me)
+3. [Main areas of interest](#interests)
+4. [Featured projects](#projects)
+5. [Professional experience](#experience)
+6. [Education](#education)
+7. [Technical and non-technical skills](#skills)
+8. [Articles and live talk](#articles)
+9. [Contact](#contact)
+
+---
+
+<a id="working-student"></a>
 
 ## 🔎 I Am Looking for a Working Student (Werkstudent) Position
 
-I am looking for a Working Student (Werkstudent) position in Artificial Intelligence (AI) in Hamburg, Germany.
+> **I am looking for a Working Student (Werkstudent) position in Artificial Intelligence (AI) in Hamburg, Germany. I am available for 20 hours per week, for at least 12 months (12+), from January 2027 until 31 March 2028. I am flexible and can extend this period even further if both sides agree.**
 
 | | |
 |---|---|
-| **Position** | Working Student (Werkstudent) |
-| **Fields** | Artificial Intelligence, Generative Artificial Intelligence, Machine Learning, Data Science, automation, and Artificial Intelligence adoption and enablement |
-| **Location** | Hamburg, Germany |
-| **Working hours** | Up to 20 hours per week |
-| **Start date** | January 2027 |
-| **Duration** | 12 months or longer |
-| **Working models** | Onsite, hybrid and remote: all of them work for me |
-| **Notice period** | None |
-| **Working languages** | English and German |
+| 💼 **Position** | Working Student (Werkstudent) |
+| 🤖 **Fields** | Artificial Intelligence, Generative Artificial Intelligence, Machine Learning, Data Science, automation, and Artificial Intelligence adoption and enablement |
+| 📍 **My place of residence** | Harburg, Hamburg (21073) \| Germany |
+| 🗺️ **Preferred working location** | Hamburg, Germany |
+| ⏰ **Working hours** | 20 hours per week |
+| 🚀 **First possible working day** | Monday, 4 January 2027 |
+| 🏁 **Last planned working day** | Friday, 31 March 2028 |
+| 📅 **Duration** | At least 12 months (12+): almost 15 months in total |
+| 🔄 **Extension** | Possible beyond 31 March 2028 if both sides agree: I am flexible |
+| 🎓 **Expected end of studies** | 31 March 2028 |
+| 🏢 **Working models** | Onsite, hybrid and remote, I am open to all of them |
+| ✅ **Notice period** | None |
+| 🗣️ **Working languages** | English: advanced (C1) and German: fluent (B2) |
 
-If you have a suitable position, please write to my [personal email address](mailto:bariskaplan2000@gmail.com) or contact me on [LinkedIn](https://www.linkedin.com/in/baris-kaplan-896652175/).
+If you have a suitable position, please write to my [personal email address](mailto:bariskaplan2000@gmail.com) or my [Koç University email address](mailto:bkaplan18@ku.edu.tr), or contact me on [LinkedIn](https://www.linkedin.com/in/baris-kaplan-896652175/).
 
 ---
 
+<a id="about-me"></a>
+
 ## 👨‍💻 About Me
 
-I am a full-time Master of Science (M.Sc.) student in Data Science at Hamburg University of Technology (TUHH), currently in my third semester. I hold a double bachelor's degree (undergraduate) in Computer Engineering, which was my main major, and Business Administration, which was my second major, from Koç University in Istanbul.
+I am a full-time Master of Science (M.Sc.) student in Data Science at Hamburg University of Technology (Technische Universität Hamburg, TUHH), and I expect to finish my degree on 31 March 2028. I also hold a double bachelor's degree (undergraduate) from Koç University in Istanbul: Computer Engineering was my main major, and Business Administration was my second major.
 
 Before my master's degree, I worked full-time for about two years as an engineer in Artificial Intelligence and Machine Learning at Huawei and Yapı Kredi Teknoloji. I built solutions with language, image, video and document models, brought them to the cloud, and presented them to customers. I also taught bootcamps, hosted live sessions and wrote technical articles.
 
 What I enjoy most is turning an idea into a working solution and then helping people use it with confidence.
 
 ---
+
+<a id="interests"></a>
 
 ## 🎯 Main Areas of Interest
 
@@ -90,14 +148,14 @@ I am also interested in Retrieval-Augmented Generation (RAG), prompt engineering
 
 ### 4. Document Artificial Intelligence and Natural Language Processing (NLP)
 
-- Optical Character Recognition (OCR) and OCR-free document understanding with the Donut Transformer
+- Optical Character Recognition (OCR) and document understanding without a separate recognition step, using the Donut Transformer
 - Information extraction, document parsing and document classification
 - Named Entity Recognition (NER), sentiment analysis, topic modelling and text classification
 - Turkish language processing, including text normalization with the open-source Zemberek library
 
 ### 5. Sports Analytics
 
-I want to use Artificial Intelligence to answer two questions: which movements lead to injuries, and which movement by which player makes a real difference in a match? At the Koç University Artificial Intelligence Lab, I analysed player and match movements in images, recorded video and live video with YOLO models and anomaly detection.
+I want to use Artificial Intelligence to answer two questions: which movements lead to injuries, and which movement by which player makes a real difference in a match? At the Koç University Artificial Intelligence Lab, I analysed player and match movements in images, recorded video and live video with You Only Look Once (YOLO) models and anomaly detection.
 
 ### 6. Artificial Intelligence Adoption, Enablement and Change Management
 
@@ -115,6 +173,8 @@ I am currently taking a course on Machine Learning and Artificial Intelligence m
 
 ---
 
+<a id="projects"></a>
+
 ## 🚀 Featured Projects
 
 ### 🤖 Agentic and Generative Artificial Intelligence
@@ -122,7 +182,7 @@ I am currently taking a course on Machine Learning and Artificial Intelligence m
 **[LangGraph Multi-Agent Question Answering and Coding](https://github.com/Baris000-eng/LangGraph_Multi_AI_Agent_Question_Answering_and_Coding_Project)**
 - A router reads each request and chooses a specialist: an advisor for general questions or a coder for programming tasks.
 - A reviewer checks the answer and can send it back once for improvement.
-- Agents are defined in Markdown files, token use is counted, and the tests run without an API key.
+- Agents are defined in Markdown files, token use is counted, and the tests run without an access key.
 - *Technologies: Python, LangGraph, Groq*
 
 **[Model Context Protocol (MCP) Documentation Search Server and Assistant](https://github.com/Baris000-eng/MCP_Documentation_Search_Server_and_AI_Assistant_Project)**
@@ -137,7 +197,7 @@ I am currently taking a course on Machine Learning and Artificial Intelligence m
 - *Technologies: Dify, n8n, Ollama, Huawei Cloud ModelArts*
 
 **[Text-to-Speech Interface with WebGPU](https://github.com/Baris000-eng/GPU_Programming_TTS_Inference_Interface)**
-- Turns typed text or uploaded PDF, Word and text files into speech directly in the browser.
+- Turns typed text or uploaded Portable Document Format (PDF), Word and text files into speech directly in the browser.
 - Compares WebGPU, which uses the graphics card, with WebAssembly, which uses the processor.
 - *Technologies: JavaScript, WebGPU, WebAssembly, OuteTTS, Open Neural Network Exchange (ONNX)*
 
@@ -147,14 +207,14 @@ I am currently taking a course on Machine Learning and Artificial Intelligence m
 - *Technologies: Python, PyTorch, Hugging Face Diffusers*
 
 **[Text Summarization Application](https://github.com/Baris000-eng/Streamlit_Powered_Text_Summarization_App)**
-- Summarizes pasted text and PDF, Word and text files. Long texts are split and summarized step by step.
+- Summarizes pasted text and Portable Document Format (PDF), Word and text files. Long texts are split and summarized step by step.
 - Users choose the model (BART, T5 or DistilBART) and the summary length.
 - *Technologies: Python, Streamlit, Hugging Face Transformers*
 
 ### 👁️ Computer Vision and Document Artificial Intelligence
 
 **[Medical Image Analysis](https://github.com/Baris000-eng/Medical_Image_Analysis)**
-- Segmentation of eye vessels, colon tissue and the Kvasir-SEG dataset, and classification with a Convolutional Neural Network (AlexNet).
+- Segmentation of eye vessels, colon tissue and images from the Kvasir-SEG dataset, and classification with a Convolutional Neural Network (AlexNet).
 - Evaluated with F1-score, precision, recall, accuracy and Dice index. Includes a survey on breast cancer detection.
 - *Technologies: Python, PyTorch, OpenCV, scikit-image*
 
@@ -174,7 +234,7 @@ I am currently taking a course on Machine Learning and Artificial Intelligence m
 
 **[Mini Google Translate](https://github.com/Baris000-eng/Mini_Google_Translate)**
 - A translation web application with speech input and spoken output.
-- *Technologies: Python, Flask, JavaScript, HTML, CSS*
+- *Technologies: Python, Flask, JavaScript, HyperText Markup Language (HTML), Cascading Style Sheets (CSS)*
 
 **[Sentiment Analysis Application](https://github.com/Baris000-eng/SentimentAnalysisOfTheUserInputOrTheContentOfTheUploadedFile)**
 - A desktop application that analyses the mood of typed text or an uploaded file.
@@ -201,7 +261,7 @@ I am currently taking a course on Machine Learning and Artificial Intelligence m
 
 **[FastAPI Projects](https://github.com/Baris000-eng/FastAPI-Projects)**
 - Backend applications with user authentication, databases, data validation and error handling, including a full-stack to-do application.
-- *Technologies: Python, FastAPI, SQL databases*
+- *Technologies: Python, FastAPI, relational databases*
 
 **[Book Portal](https://github.com/Baris000-eng/Spring_Book_Portal_Project)**
 - A book portal web application from my Java internship.
@@ -214,13 +274,22 @@ I am currently taking a course on Machine Learning and Artificial Intelligence m
 
 ---
 
+<a id="experience"></a>
+
 ## 💼 Professional Experience
+
+```mermaid
+flowchart LR
+    A["2021 to 2023<br/>Six internships"] --> B["2023 to 2024<br/>Yapı Kredi Teknoloji<br/>Full-time"]
+    B --> C["2024 to 2025<br/>Huawei Technologies<br/>Full-time"]
+    C --> D["2025 to 2028<br/>Master of Science<br/>in Data Science"]
+```
 
 ### Artificial Intelligence and Machine Learning Engineer, Huawei Technologies
 *Full-time | April 2024 – August 2025*
 
 **Customer solutions**
-- Developed, tested and deployed Artificial Intelligence solutions and cloud-based Proofs of Concept (PoCs) for customers in Turkey and abroad.
+- Developed, tested and deployed Artificial Intelligence solutions and cloud-based Proofs of Concept (PoCs) for customers in Türkiye and abroad.
 - Worked directly with customers to understand their use cases and design complete pipelines, from data preparation to model evaluation.
 - Built a Visual Question Answering (VQA) system that finds important points in long customer-meeting documents.
 - Prepared a Stable Diffusion demonstration for a robotics customer.
@@ -244,81 +313,171 @@ I am currently taking a course on Machine Learning and Artificial Intelligence m
 - Improved the accuracy of information-extraction pipelines by about 5%.
 - Compared Mistral 7B and Llama 2 on very long and very short documents, and integrated Llama 2 into the extraction step.
 - Worked on ViBERTGrid, BiLSTM-CRF, custom Named Entity Recognition (NER) and document classification.
-- Automated the preparation of labelling data with Python, and gained backend experience with FastAPI, PL/SQL and MongoDB.
+- Automated the preparation of labelling data with Python, and gained backend experience with FastAPI, Procedural Language/Structured Query Language (PL/SQL) and MongoDB.
 
 ### Internships
 
 | Company | Role | Period | Highlights |
 |---|---|---|---|
-| **Fibabanka** | Machine Learning Operations (MLOps) and Big Data | Sep 2022 – Feb 2023 | Automated five daily jobs with Airflow; analysed employee churn; worked with Spark, Kafka, Hadoop and Elasticsearch; gave two talks on anomaly detection |
-| **OBSS** | Java Development | Jun 2022 – Aug 2022 | Full-stack library application with Spring Boot and React; personal blog and small YouTube clone |
-| **Insumo** | Quality Assurance Testing | Mar 2022 – May 2022 | Tested an iOS application, reported defects and documented user experience findings |
-| **Dimo** | Digital Growth (Sales and Marketing) | Oct 2021 | Market research in Portugal and Spain, and customer contact |
-| **Aktek Bilişim** | Strategic Planning and Business Development | Aug 2021 – Sep 2021 | Market and competitor research on Artificial Intelligence software |
-| **Aktek Bilişim** | Natural Language Processing Software Engineering | Jun 2021 – Aug 2021 | Improved Turkish text normalization; built backend parts of a Turkish chatbot with Java and Spring Boot |
+| **Fibabanka** | Machine Learning Operations (MLOps) and Big Data | September 2022 – February 2023 | Automated five daily jobs with Airflow; analysed employee churn; worked with Spark, Kafka, Hadoop and Elasticsearch; gave two talks on anomaly detection |
+| **OBSS** | Java Development | June 2022 – August 2022 | Full-stack library application with Spring Boot and React; personal blog and small YouTube clone |
+| **Insumo** | Quality Assurance Testing | March 2022 – May 2022 | Tested an iOS application, reported defects and documented user experience findings |
+| **Dimo** | Digital Growth (Sales and Marketing) | October 2021 | Market research in Portugal and Spain, and customer contact |
+| **Aktek Bilişim** | Strategic Planning and Business Development | August 2021 – September 2021 | Market and competitor research on Artificial Intelligence software |
+| **Aktek Bilişim** | Natural Language Processing Software Engineering | June 2021 – August 2021 | Improved Turkish text normalization; built backend parts of a Turkish chatbot with Java and Spring Boot |
 
 ---
 
+<a id="education"></a>
+
 ## 🎓 Education
 
-**Hamburg University of Technology (TUHH), Germany** | 2025 – 2028
-Master of Science (M.Sc.) in Data Science, currently in the third semester
+**Hamburg University of Technology (Technische Universität Hamburg, TUHH), Hamburg, Germany** | 2025 – 31 March 2028
+- Master of Science (M.Sc.) in Data Science, full-time
+- Third semester (winter semester 2026/2027)
 
-**Koç University, Istanbul** | 2018 – 2023
-Double bachelor's degree (undergraduate), Grade Point Average (GPA): 3.30 / 4.00
+**Koç University (Koç Üniversitesi), Istanbul, Türkiye** | 2018 – 2023
+- Double bachelor's degree (undergraduate), Grade Point Average (GPA): 3.30 / 4.00
 - Main major: Bachelor of Science (B.Sc.) in Computer Engineering
 - Second major: Bachelor of Arts (B.A.) in Business Administration
 - Track programs: Data Science, and Data Privacy and Security
 - [Collection of my university projects](https://github.com/Baris000-eng/My_University_Projects)
 
-**Istanbul Atatürk High School of Science** | 2014 – 2018
-Grade Point Average (GPA): 93.92 / 100
+**Istanbul Atatürk High School of Science (İstanbul Atatürk Fen Lisesi), Istanbul, Türkiye** | 2014 – 2018
+- Grade Point Average (GPA): 93.92 / 100
 
 ---
 
+<a id="skills"></a>
+
 ## 🛠️ Technical Skills
 
-| Category | Technologies |
-|---|---|
-| **Programming languages** | Python, Java, C, JavaScript, Structured Query Language (SQL), Scheme |
-| **Machine Learning and Deep Learning** | PyTorch, TensorFlow, Keras, Scikit-learn, Hugging Face Transformers and Diffusers |
-| **Large Language Models (LLMs)** | Mistral 7B, Llama 2, Llama 3.1, DeepSeek-R1, GLM-4, Gemini, Ollama, Groq |
-| **Image and video generation** | Stable Diffusion, HunyuanVideo |
-| **Agents and automation** | LangGraph, Model Context Protocol (MCP), n8n, Dify |
-| **Computer vision** | YOLO, OpenCV, MediaPipe, Tesseract, Donut Transformer |
-| **Web development** | FastAPI, Flask, Django, Spring Boot, React, HTML5, CSS3 |
-| **Desktop development** | PyQt5, Tkinter |
-| **Data and streaming** | Apache Spark, Apache Kafka, Apache Flink, Apache Airflow, Hadoop, Databricks |
-| **Databases and search** | PostgreSQL, MySQL, SQLite, MongoDB, Redis, Elasticsearch |
-| **Cloud and deployment** | Huawei Cloud, ModelArts, ExeML, Object Storage Service (OBS), Docker, Kubernetes |
-| **Data analysis** | Pandas, NumPy, Matplotlib, Microsoft Power BI, Microsoft Excel |
-| **Teamwork and tools** | Git, GitHub, Jira, Confluence, Notion, Trello, Postman, Microsoft 365, Google Workspace |
+### Programming Languages and Software Engineering
 
-### 📜 Certifications
+| Category | Skills |
+|---|---|
+| **Programming languages** | Python, Java, C, JavaScript, Structured Query Language (SQL), Procedural Language/Structured Query Language (PL/SQL), Scheme, shell scripting |
+| **Markup and data formats** | HyperText Markup Language (HTML5), Cascading Style Sheets (CSS3), Extensible Markup Language (XML), JavaScript Object Notation (JSON), Markdown |
+| **Software engineering concepts** | Object-Oriented Programming (OOP), functional programming, SOLID principles, Domain-Driven Design, modular design, data structures and algorithms |
+| **Design patterns** | Model-View-Controller (MVC), Observer, Factory, Singleton |
+| **Python web development** | FastAPI, Flask, Django, Streamlit, Jinja |
+| **Java web development** | Spring Boot, Spring Framework, Hibernate, Java Database Connectivity (JDBC), Servlets, JavaServer Pages (JSP), Java 2 Platform Enterprise Edition (J2EE), Apache Tomcat |
+| **Frontend development** | React, JavaScript, HTML5, CSS3 |
+| **Desktop development** | PyQt5, Tkinter |
+| **Interfaces and security** | Representational State Transfer (REST) Application Programming Interfaces (APIs), Role-Based Access Control (RBAC), password hashing and salting with bcrypt, pagination, serialization and deserialization, email sending with Simple Mail Transfer Protocol (SMTP) |
+| **Testing and quality assurance** | JUnit, pytest, Postman, TestFlight, SwiftUI testing, test scenarios, defect reporting |
+| **Build and version control** | Apache Maven, Git, GitHub, GitHub Actions |
+
+### Artificial Intelligence (AI) and Machine Learning (ML)
+
+| Category | Skills |
+|---|---|
+| **Frameworks and libraries** | PyTorch, TensorFlow, Keras, Scikit-learn, Hugging Face Transformers, Hugging Face Diffusers |
+| **Model development** | Data preparation, model training, distributed model training, fine-tuning, inference, evaluation, deployment, model conversion with Open Neural Network Exchange (ONNX) |
+| **Machine Learning methods** | Linear Regression, Logistic Regression, Naive Bayes, Random Forest, K-Means clustering, anomaly detection, time-series analysis |
+| **Deep Learning methods** | Neural networks, Convolutional Neural Networks (CNN), Recurrent Neural Networks (RNN), Long Short-Term Memory (LSTM), Transformer models, U-Net, Variational Autoencoder (VAE) |
+| **Learning approaches** | Few-shot learning, zero-shot learning, n-way k-shot learning, continual learning, active learning |
+| **Graph and search methods** | Graph theory, Breadth-First Search (BFS), Depth-First Search (DFS), A* search, connected components |
+| **Explainable Artificial Intelligence** | Counterfactual explanations, partial dependence, accumulated local effects, decision trees |
+| **Data annotation and preprocessing** | Document, image, video, sound and voice data; Label Studio |
+
+### Generative and Agentic Artificial Intelligence
+
+| Category | Skills |
+|---|---|
+| **Large Language Models (LLMs)** | Mistral 7B, Llama 2, Llama 3.1, DeepSeek-R1, GLM-4, Gemini, T5, DistilBERT |
+| **Model access and hosting** | Application Programming Interfaces (APIs) of Gemini, Groq and OpenAI; Ollama; local and cloud models |
+| **Methods** | Retrieval-Augmented Generation (RAG), prompt engineering, chatbot development, dataset augmentation, synthetic data generation, text summarization |
+| **Agents and automation** | LangGraph, Model Context Protocol (MCP), n8n, Dify, multi-agent systems, workflow design |
+| **Image and video generation** | Stable Diffusion, HunyuanVideo, text-to-image, text-to-video, video synthesis |
+| **Speech** | Text-to-speech generation, speech-to-text generation |
+| **Benchmarking Large Language Models** | Context window, inference time, throughput in tokens per second, token generation time |
+| **Benchmarking text-to-image models** | Image quality, prompt alignment, generation time |
+
+### Computer Vision, Document Artificial Intelligence and Natural Language Processing (NLP)
+
+| Category | Skills |
+|---|---|
+| **Computer vision** | YOLOv3, YOLOv5, DeepNet, OpenCV, MediaPipe, object detection, image classification, image segmentation, hand detection, landmark detection, pose estimation |
+| **Image and video analysis** | Image tagging, video captioning, frame extraction, video summarization, sports analytics |
+| **Visual language tasks** | Visual Question Answering (VQA), Vision-Language Models (VLM), image-to-text |
+| **Document Artificial Intelligence** | Optical Character Recognition (OCR), Tesseract, Donut Transformer, ViBERTGrid, BiLSTM-CRF, document parsing, document classification, information extraction |
+| **Natural Language Processing** | Named Entity Recognition (NER), sentiment analysis, topic modelling, text classification, tokenization, lemmatization, stemming, text normalization, spaCy, NLTK, Zemberek |
+
+### Data, Cloud and Infrastructure
+
+| Category | Skills |
+|---|---|
+| **Big data and streaming** | Apache Spark, PySpark, Spark Streaming, Resilient Distributed Datasets (RDDs), Spark Machine Learning Library (MLlib), Apache Kafka, Apache Flink, Hadoop, Hadoop Distributed File System (HDFS), MapReduce, Cloudera, Hive, Impala, Databricks |
+| **Workflow scheduling** | Apache Airflow |
+| **Relational databases** | PostgreSQL, MySQL, SQLite, Microsoft Access |
+| **Non-relational databases and search** | MongoDB, Redis, Elasticsearch |
+| **Data analysis and visualization** | Pandas, NumPy, Matplotlib, Exploratory Data Analysis (EDA), web scraping with Selenium, dashboards, Microsoft Power BI |
+| **Cloud platforms** | Huawei Cloud (ModelArts, ExeML, Object Storage Service (OBS), Cloud Search Service), Microsoft Azure, fundamentals of Amazon Web Services (AWS) |
+| **Containers and hardware** | Docker, Kubernetes, Huawei Atlas servers, Graphics Processing Unit (GPU) and Neural Processing Unit (NPU) configuration testing, WebGPU |
+| **Security and privacy** | Data privacy, computer networks and security, connected-vehicle security |
+
+### Office, Design and Productivity Tools
+
+| Category | Skills |
+|---|---|
+| **Microsoft 365 and Office** | PowerPoint, SharePoint, Word, Excel (formulas, XLOOKUP, PivotTables, Power Query, charts, Solver), Microsoft Project |
+| **Google Workspace** | Docs, Sheets, Slides, Drive, Meet, Gemini in Google Workspace, NotebookLM (summaries, mind maps and audio overviews) |
+| **Design tools** | Figma, Canva, Zeplin |
+| **Project management and documentation** | Jira, Confluence, Notion, Trello |
+| **Development environments** | Visual Studio Code, PyCharm, IntelliJ IDEA, Eclipse, Spyder, Xcode, Jupyter Notebook, Google Colab |
+| **Operating systems** | macOS, Linux (Ubuntu), Unix command line, Windows |
+| **Test data** | Mockaroo |
+| **Tools I would like to learn next** | AppSheet, Looker Studio, Skywise |
+
+---
+
+## 🤝 Non-Technical Skills
+
+| Category | Skills |
+|---|---|
+| **Artificial Intelligence adoption and change management** | Change management, Artificial Intelligence enablement, transformation and adoption, digital transformation, employee engagement, workflow transformation, user enablement |
+| **Training and knowledge transfer** | Bootcamps, workshops, live sessions, training materials, guides, e-learning formats, pair-programming sessions, explaining technology to non-technical people |
+| **Communication and presentation** | Technical presentations, demonstrations, public speaking, technical writing, internal communication, content for different target groups |
+| **Content creation** | Text, image and video content with Generative Artificial Intelligence, articles, marketing content |
+| **Customer and stakeholder management** | Customer consulting, onsite and remote customer support, stakeholder management, customer-first approach |
+| **Business and strategy** | Requirements analysis, use case analysis and implementation, solution architecture, Proofs of Concept (PoCs), budgeting discussions, process improvement and standardization |
+| **Market research and marketing** | Market and competitor research; analysis of Strengths, Weaknesses, Opportunities and Threats (SWOT); analysis of Political, Economic, Social, Technological, Environmental and Legal factors (PESTEL); digital marketing Key Performance Indicators (KPIs); customer outreach |
+| **Research** | Literature reviews, academic writing, analysis of scientific papers, technology evaluation, feasibility assessment, experimentation |
+| **Project work** | Agile methods, Scrum, Kanban, sprint planning, progress tracking, technical documentation |
+| **Teamwork** | Cross-functional teamwork, international collaboration, code reviews |
+| **Personal strengths** | Creativity, initiative, ownership, structured and independent work, fast learning, bringing in new ideas |
+| **Languages** | English: advanced (C1), German: fluent (B2), French: beginner (A1), Turkish: native |
+
+---
+
+## 📜 Certifications
 
 - Huawei Certified Cloud Developer Professional (HCCDP) in Artificial Intelligence
 - Huawei Certified Cloud Developer Associate (HCCDA) in Artificial Intelligence, Big Data and Tech Essentials
 
 ---
 
+<a id="articles"></a>
+
 ## ✍️ Articles
 
 | Date | Article |
 |---|---|
-| Aug 2025 | [Image Recognition with Huawei Cloud](https://medium.com/huawei-developers/ace-your-image-recognition-tasks-with-huawei-cloud-image-recognition-service-9c9d4d86c3ea) |
-| Jun 2025 | [Huawei Cloud ModelArts Compared with Amazon SageMaker](https://medium.com/huawei-developers/cloud-ai-smackdown-huawei-cloud-modelarts-vs-aws-sagemaker-67e30dcab14a) |
+| August 2025 | [Image Recognition with Huawei Cloud](https://medium.com/huawei-developers/ace-your-image-recognition-tasks-with-huawei-cloud-image-recognition-service-9c9d4d86c3ea) |
+| June 2025 | [Huawei Cloud ModelArts Compared with Amazon SageMaker](https://medium.com/huawei-developers/cloud-ai-smackdown-huawei-cloud-modelarts-vs-aws-sagemaker-67e30dcab14a) |
 | May 2025 | [Training a Linear Regression Model with Data from Object Storage Service (OBS)](https://medium.com/huawei-developers/%EF%B8%8Fhow-to-use-csv-data-from-huawei-cloud-object-storage-service-obs-to-train-a-linear-regression-515b38f08534), also available [in Turkish](https://medium.com/huawei-developers-tr/%EF%B8%8Fhuawei-cloud-object-storage-service-obs-%C3%BCzerinden-csv-verilerini-kullanarak-do%C4%9Frusal-regresyon-1ad508490685) |
-| Apr 2025 | [Building an End-to-End Text Extraction Pipeline](https://medium.com/huawei-developers/%EF%B8%8Fimplementation-of-an-end-to-end-text-extraction-pipeline-using-huawei-clouds-optical-character-48ff079400a9) |
-| Apr 2025 | [Uploading a Custom Docker Image to a Container Repository](https://medium.com/huawei-developers/%EF%B8%8Fpushing-a-custom-docker-image-of-a-hello-world-applicatto-the-software-repository-for-container-a09cbda9773f) |
-| Feb 2025 | [What Stable Diffusion Is and How Its Settings Change the Result](https://medium.com/huawei-developers/%EF%B8%8Fwhat-is-stable-diffusion-how-pipe-parameters-influence-the-outcome-of-stable-diffusion-inference-f59cdff9e2c6) |
-| Jan 2025 | [An Overview of the Variational Autoencoder (VAE)](https://medium.com/@bkaplan18/an-overview-of-variational-autoencoder-vae-kl-divergence-evidence-lower-bound-elbo-6583729f169a) |
-| Jan 2025 | [Guide to the Artificial Intelligence Services of Huawei Cloud](https://medium.com/huawei-developers/%EF%B8%8F-the-ultimate-guide-to-huawei-cloud-artificial-intelligence-ai-services-cdc8333dcdb6) |
-| Dec 2024 | [An End-to-End Pipeline for Person Detection](https://medium.com/huawei-developers/%EF%B8%8Fcreating-an-end-to-end-ai-pipeline-for-a-person-detection-application-using-huawei-cloud-91c8c916b8ce) |
+| April 2025 | [Building an End-to-End Text Extraction Pipeline](https://medium.com/huawei-developers/%EF%B8%8Fimplementation-of-an-end-to-end-text-extraction-pipeline-using-huawei-clouds-optical-character-48ff079400a9) |
+| April 2025 | [Uploading a Custom Docker Image to a Container Repository](https://medium.com/huawei-developers/%EF%B8%8Fpushing-a-custom-docker-image-of-a-hello-world-applicatto-the-software-repository-for-container-a09cbda9773f) |
+| February 2025 | [What Stable Diffusion Is and How Its Settings Change the Result](https://medium.com/huawei-developers/%EF%B8%8Fwhat-is-stable-diffusion-how-pipe-parameters-influence-the-outcome-of-stable-diffusion-inference-f59cdff9e2c6) |
+| January 2025 | [An Overview of the Variational Autoencoder (VAE)](https://medium.com/@bkaplan18/an-overview-of-variational-autoencoder-vae-kl-divergence-evidence-lower-bound-elbo-6583729f169a) |
+| January 2025 | [Guide to the Artificial Intelligence Services of Huawei Cloud](https://medium.com/huawei-developers/%EF%B8%8F-the-ultimate-guide-to-huawei-cloud-artificial-intelligence-ai-services-cdc8333dcdb6) |
+| December 2024 | [An End-to-End Pipeline for Person Detection](https://medium.com/huawei-developers/%EF%B8%8Fcreating-an-end-to-end-ai-pipeline-for-a-person-detection-application-using-huawei-cloud-91c8c916b8ce) |
 
 ## 🎤 Live Talk
 
-**[Artificial Intelligence and Its Application Areas](https://www.youtube.com/live/3m7KuZ_7W78)** (in Turkish, October 2024)
-A live talk for Huawei Developer Groups Türkiye and students at Selçuk University in Konya, Türkiye, about recent developments, real-world uses and career opportunities in Artificial Intelligence.
+**[Artificial Intelligence and Its Application Areas](https://www.youtube.com/live/3m7KuZ_7W78)** (in Turkish, October 2024)<br>
+A live talk for Huawei Developer Groups Türkiye and Selçuk University in Konya, Türkiye, about recent developments, real-world uses and career opportunities in Artificial Intelligence.
 
 ## 🔬 Research Topics
 
@@ -327,11 +486,14 @@ A live talk for Huawei Developer Groups Türkiye and students at Selçuk Univers
 
 ---
 
+<a id="contact"></a>
+
 ## 📫 Contact
 
-I am always happy to talk about Artificial Intelligence, sports analytics and new opportunities.
+I am always happy to talk about Artificial Intelligence, sports analytics and new opportunities. You are welcome to write to either of my email addresses.
 
 - **Personal email address:** [bariskaplan2000@gmail.com](mailto:bariskaplan2000@gmail.com)
 - **Koç University email address:** [bkaplan18@ku.edu.tr](mailto:bkaplan18@ku.edu.tr)
+- **Phone number:** I will gladly provide my phone number upon request through either of my email addresses.
 - **LinkedIn:** [baris-kaplan-896652175](https://www.linkedin.com/in/baris-kaplan-896652175/)
 - **Portfolio website:** [baris000-eng.github.io](https://baris000-eng.github.io/)
