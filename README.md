@@ -14,17 +14,17 @@ Harburg is a district in the south of Hamburg, where my university is also locat
 
 ### 🔎 I am looking for a Working Student (Werkstudent) position in Artificial Intelligence (AI) for 20 hours per week
 
-**I am ready to support your Artificial Intelligence (AI) team from January 2027.**
+**I am ready to support your Artificial Intelligence (AI) team from Monday, 4 January 2027.**
 
 I bring two years of full-time engineering experience in Artificial Intelligence (AI) and Machine Learning (ML) from Huawei Technologies and Yapı Kredi Teknoloji. I can support your team with Generative Artificial Intelligence, Large Language Models (LLMs), agents and automation, computer vision, document analysis, Python software development, and training for your colleagues.
 
 ⏰ **Working hours:** 20 hours per week<br>
 📅 **Duration:** at least 12 months (12+), from Monday, 4 January 2027 to Friday, 31 March 2028<br>
-🔄 **Extension:** possible beyond 31 March 2028 if both sides agree<br>
+🔄 **Extension:** possible beyond Friday, 31 March 2028 if both sides agree<br>
 🏢 **Working models:** onsite, hybrid and remote, I am open to all of them<br>
 🗺️ **Preferred working location:** Hamburg, Germany<br>
 🗣️ **Working languages:** English (C1) and German (B2)<br>
-✅ **Notice period:** none, I can start on 4 January 2027
+✅ **Notice period:** none, I can start on Monday, 4 January 2027
 
 📧 You are welcome to write to either of my email addresses:<br>
 **Personal email address:** [bariskaplan2000@gmail.com](mailto:bariskaplan2000@gmail.com)<br>
@@ -76,7 +76,7 @@ I bring two years of full-time engineering experience in Artificial Intelligence
 
 ## 🔎 I Am Looking for a Working Student (Werkstudent) Position
 
-> **I am looking for a Working Student (Werkstudent) position in Artificial Intelligence (AI) in Hamburg, Germany. I am available for 20 hours per week, for at least 12 months (12+), from January 2027 until 31 March 2028. I am flexible and can extend this period even further if both sides agree.**
+> **I am looking for a Working Student (Werkstudent) position in Artificial Intelligence (AI) in Hamburg, Germany. I am available for 20 hours per week, for at least 12 months (12+), from Monday, 4 January 2027 until Friday, 31 March 2028. I am flexible and can extend this period even further if both sides agree.**
 
 | | |
 |---|---|
@@ -88,8 +88,8 @@ I bring two years of full-time engineering experience in Artificial Intelligence
 | 🚀 **First possible working day** | Monday, 4 January 2027 |
 | 🏁 **Last planned working day** | Friday, 31 March 2028 |
 | 📅 **Duration** | At least 12 months (12+): almost 15 months in total |
-| 🔄 **Extension** | Possible beyond 31 March 2028 if both sides agree: I am flexible |
-| 🎓 **Expected end of studies** | 31 March 2028 |
+| 🔄 **Extension** | Possible beyond Friday, 31 March 2028 if both sides agree: I am flexible |
+| 🎓 **Expected end of studies** | Friday, 31 March 2028 |
 | 🏢 **Working models** | Onsite, hybrid and remote, I am open to all of them |
 | ✅ **Notice period** | None |
 | 🗣️ **Working languages** | English: advanced (C1) and German: fluent (B2) |
@@ -102,7 +102,7 @@ If you have a suitable position, please write to my [personal email address](mai
 
 ## 👨‍💻 About Me
 
-I am a full-time Master of Science (M.Sc.) student in Data Science at Hamburg University of Technology (Technische Universität Hamburg, TUHH), and I expect to finish my degree on 31 March 2028. I also hold a double bachelor's degree (undergraduate) from Koç University in Istanbul: Computer Engineering was my main major, and Business Administration was my second major.
+I am a full-time Master of Science (M.Sc.) student in Data Science at Hamburg University of Technology (Technische Universität Hamburg, TUHH), and I expect to finish my degree on Friday, 31 March 2028. I also hold a double bachelor's degree (undergraduate) from Koç University in Istanbul: Computer Engineering was my main major, and Business Administration was my second major.
 
 Before my master's degree, I worked full-time for about two years as an engineer in Artificial Intelligence and Machine Learning at Huawei and Yapı Kredi Teknoloji. I built solutions with language, image, video and document models, brought them to the cloud, and presented them to customers. I also taught bootcamps, hosted live sessions and wrote technical articles.
 
@@ -332,7 +332,7 @@ flowchart LR
 
 ## 🎓 Education
 
-**Hamburg University of Technology (Technische Universität Hamburg, TUHH), Hamburg, Germany** | 2025 – 31 March 2028
+**Hamburg University of Technology (Technische Universität Hamburg, TUHH), Hamburg, Germany** | 2025 – 2028
 - Master of Science (M.Sc.) in Data Science, full-time
 - Third semester (winter semester 2026/2027)
 
