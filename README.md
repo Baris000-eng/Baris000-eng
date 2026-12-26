@@ -67,7 +67,7 @@ My main areas are generative AI, Large Language Models (LLMs), AI agents, docume
 | **Planned end date** | Friday, 31 March 2028 (almost 15 months in total) |
 | **Contract extension** | Possible after 31 March 2028, if both sides agree |
 
-### 📍 4. Working Location
+### 📍 4. Working Location (Germany)
 
 | | |
 |---|---|
