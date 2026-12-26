@@ -199,9 +199,9 @@ Python is my main language for AI, automation and backend development. I use SQL
 
 ### ✨ Generative Artificial Intelligence (AI) and Large Language Models (LLMs)
 
-I build assistants that answer questions from documents with Retrieval-Augmented Generation (RAG). I also fine-tune and compare models and create images from text.
+I build assistants that answer questions from documents with Retrieval-Augmented Generation (RAG). I also connect applications to models through LLM Application Programming Interfaces (APIs), fine-tune and compare models, and create images and videos from text with Stable Diffusion (text-to-image) and HunyuanVideo (text-to-video).
 
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![RAG](https://img.shields.io/badge/RAG-0F766E?style=for-the-badge) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) ![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge) ![Stable Diffusion](https://img.shields.io/badge/Stable_Diffusion-7B2CBF?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-6D28D9?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG-0F766E?style=for-the-badge) ![LLM APIs](https://img.shields.io/badge/LLM_APIs-BE185D?style=for-the-badge) ![OpenAI](https://img.shields.io/badge/OpenAI-10A37F?style=for-the-badge) ![Llama](https://img.shields.io/badge/Llama-0467DF?style=for-the-badge&logo=meta&logoColor=white) ![Mistral](https://img.shields.io/badge/Mistral-FA520F?style=for-the-badge&logo=mistralai&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) ![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white) ![Stable Diffusion](https://img.shields.io/badge/Stable_Diffusion-7B2CBF?style=for-the-badge) ![HunyuanVideo](https://img.shields.io/badge/HunyuanVideo-0052D9?style=for-the-badge)
 
 > 📌 **Used in:** Huawei and the [AI Assistant for Material Orders](https://github.com/Baris000-eng/AI_Assistant_Project)
 
@@ -229,13 +229,13 @@ I detect objects and movements in images and videos. I also extract information 
 
 > 📌 **Used in:** Huawei, Yapı Kredi Teknoloji and [Real-Time Hand Detection](https://github.com/Baris000-eng/hand_detection)
 
-### ⚙️ Backend and Web Applications
+### ⚙️ Backend, Web and Desktop Applications
 
-I turn models and ideas into Application Programming Interfaces (APIs) and web applications that people can use.
+I turn models and ideas into Application Programming Interfaces (APIs) and web applications. I also develop desktop applications with a Graphical User Interface (GUI) in Python (PyQt5, Tkinter) and Java (Swing).
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-3BABC3?style=for-the-badge&logo=flask&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-3BABC3?style=for-the-badge&logo=flask&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) ![PyQt5](https://img.shields.io/badge/PyQt5-41CD52?style=for-the-badge&logo=qt&logoColor=white) ![Tkinter](https://img.shields.io/badge/Tkinter-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Java Swing](https://img.shields.io/badge/Java_Swing-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-> 📌 **Used in:** Yapı Kredi Teknoloji, OBSS and [FastAPI Projects](https://github.com/Baris000-eng/FastAPI-Projects)
+> 📌 **Used in:** Huawei, Yapı Kredi Teknoloji, OBSS, [University Projects](https://github.com/Baris000-eng/My_University_Projects) and [FastAPI Projects](https://github.com/Baris000-eng/FastAPI-Projects)
 
 ### 📊 Databases and Big Data
 
@@ -249,15 +249,15 @@ I store and query data, process live data streams and automate daily data jobs.
 
 I train and deploy models in the cloud, package applications in containers and manage code with version control.
 
-![Huawei Cloud](https://img.shields.io/badge/Huawei_Cloud-C7000B?style=for-the-badge&logo=huawei&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F03C2E?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Huawei Cloud](https://img.shields.io/badge/Huawei_Cloud-C7000B?style=for-the-badge&logo=huawei&logoColor=white) ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge) ![Amazon Web Services](https://img.shields.io/badge/Amazon_Web_Services-FF9900?style=for-the-badge) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F03C2E?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 
-> 📌 **Used in:** Huawei, including Proofs of Concept (PoCs) for customers
+> 📌 **Used in:** Huawei, including Proofs of Concept (PoCs) for customers, and [Real-Time Taxi Fleet Monitoring](https://github.com/Baris000-eng/Real_Time_Traffic_Monitoring_App) with Docker and Microsoft Azure
 
 ### 🗂️ Office, Reporting and Teamwork
 
 I create reports and presentations, plan tasks and document results so that everyone can follow them.
 
-![Microsoft 365](https://img.shields.io/badge/Microsoft_365-0078D4?style=for-the-badge) ![Google Workspace](https://img.shields.io/badge/Google_Workspace-4285F4?style=for-the-badge) ![Power BI](https://img.shields.io/badge/Power_BI-C28F00?style=for-the-badge) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white) ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge) ![Microsoft PowerPoint](https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=for-the-badge) ![Microsoft 365](https://img.shields.io/badge/Microsoft_365-0078D4?style=for-the-badge) ![Google Workspace](https://img.shields.io/badge/Google_Workspace-4285F4?style=for-the-badge) ![Power BI](https://img.shields.io/badge/Power_BI-C28F00?style=for-the-badge) ![Canva](https://img.shields.io/badge/Canva-00A6AC?style=for-the-badge) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white) ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
 
 > 📌 **Used in:** Huawei and Yapı Kredi Teknoloji
 
@@ -476,9 +476,9 @@ Python ist meine Hauptsprache für KI, Automatisierung und Backend-Entwicklung. 
 
 ### ✨ Generative Künstliche Intelligenz (KI) und große Sprachmodelle (LLMs)
 
-Ich entwickle Assistenten, die mit Retrieval-Augmented Generation (RAG) Fragen aus Dokumenten beantworten. Außerdem passe ich Modelle an, vergleiche sie und erstelle Bilder aus Text.
+Ich entwickle Assistenten, die mit Retrieval-Augmented Generation (RAG) Fragen aus Dokumenten beantworten. Außerdem binde ich Modelle über Programmierschnittstellen (LLM-APIs) in Anwendungen ein, passe Modelle an, vergleiche sie und erstelle Bilder und Videos aus Text mit Stable Diffusion (Text-to-Image) und HunyuanVideo (Text-to-Video).
 
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![RAG](https://img.shields.io/badge/RAG-0F766E?style=for-the-badge) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) ![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge) ![Stable Diffusion](https://img.shields.io/badge/Stable_Diffusion-7B2CBF?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-6D28D9?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG-0F766E?style=for-the-badge) ![LLM APIs](https://img.shields.io/badge/LLM_APIs-BE185D?style=for-the-badge) ![OpenAI](https://img.shields.io/badge/OpenAI-10A37F?style=for-the-badge) ![Llama](https://img.shields.io/badge/Llama-0467DF?style=for-the-badge&logo=meta&logoColor=white) ![Mistral](https://img.shields.io/badge/Mistral-FA520F?style=for-the-badge&logo=mistralai&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) ![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white) ![Stable Diffusion](https://img.shields.io/badge/Stable_Diffusion-7B2CBF?style=for-the-badge) ![HunyuanVideo](https://img.shields.io/badge/HunyuanVideo-0052D9?style=for-the-badge)
 
 > 📌 **Praxiserfahrung:** Huawei und der [KI-Assistent für Materialbestellungen](https://github.com/Baris000-eng/AI_Assistant_Project)
 
@@ -506,13 +506,13 @@ Ich erkenne Objekte und Bewegungen in Bildern und Videos. Außerdem extrahiere i
 
 > 📌 **Praxiserfahrung:** Huawei, Yapı Kredi Teknoloji und [Handerkennung in Echtzeit](https://github.com/Baris000-eng/hand_detection)
 
-### ⚙️ Backend und Webanwendungen
+### ⚙️ Backend, Web- und Desktop-Anwendungen
 
-Ich mache aus Modellen und Ideen Programmierschnittstellen (APIs) und Webanwendungen, die Menschen nutzen können.
+Ich mache aus Modellen und Ideen Programmierschnittstellen (APIs) und Webanwendungen. Außerdem entwickle ich Desktop-Anwendungen mit grafischer Benutzeroberfläche (GUI) in Python (PyQt5, Tkinter) und Java (Swing).
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-3BABC3?style=for-the-badge&logo=flask&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-3BABC3?style=for-the-badge&logo=flask&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) ![PyQt5](https://img.shields.io/badge/PyQt5-41CD52?style=for-the-badge&logo=qt&logoColor=white) ![Tkinter](https://img.shields.io/badge/Tkinter-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Java Swing](https://img.shields.io/badge/Java_Swing-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-> 📌 **Praxiserfahrung:** Yapı Kredi Teknoloji, OBSS und [FastAPI-Projekte](https://github.com/Baris000-eng/FastAPI-Projects)
+> 📌 **Praxiserfahrung:** Huawei, Yapı Kredi Teknoloji, OBSS, [Universitätsprojekte](https://github.com/Baris000-eng/My_University_Projects) und [FastAPI-Projekte](https://github.com/Baris000-eng/FastAPI-Projects)
 
 ### 📊 Datenbanken und Big Data
 
@@ -526,15 +526,15 @@ Ich speichere Daten und frage sie ab, verarbeite Datenströme in Echtzeit und au
 
 Ich trainiere Modelle in der Cloud und stelle sie dort bereit, verpacke Anwendungen in Container und verwalte Code mit Versionskontrolle.
 
-![Huawei Cloud](https://img.shields.io/badge/Huawei_Cloud-C7000B?style=for-the-badge&logo=huawei&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F03C2E?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Huawei Cloud](https://img.shields.io/badge/Huawei_Cloud-C7000B?style=for-the-badge&logo=huawei&logoColor=white) ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge) ![Amazon Web Services](https://img.shields.io/badge/Amazon_Web_Services-FF9900?style=for-the-badge) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F03C2E?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 
-> 📌 **Praxiserfahrung:** Huawei, unter anderem Proofs of Concept (PoCs) für Kunden
+> 📌 **Praxiserfahrung:** Huawei, unter anderem Proofs of Concept (PoCs) für Kunden, und [Überwachung einer Taxiflotte in Echtzeit](https://github.com/Baris000-eng/Real_Time_Traffic_Monitoring_App) mit Docker und Microsoft Azure
 
 ### 🗂️ Büro, Berichte und Zusammenarbeit
 
 Ich erstelle Berichte und Präsentationen, plane Aufgaben und dokumentiere Ergebnisse so, dass alle sie nachvollziehen können.
 
-![Microsoft 365](https://img.shields.io/badge/Microsoft_365-0078D4?style=for-the-badge) ![Google Workspace](https://img.shields.io/badge/Google_Workspace-4285F4?style=for-the-badge) ![Power BI](https://img.shields.io/badge/Power_BI-C28F00?style=for-the-badge) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white) ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge) ![Microsoft PowerPoint](https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=for-the-badge) ![Microsoft 365](https://img.shields.io/badge/Microsoft_365-0078D4?style=for-the-badge) ![Google Workspace](https://img.shields.io/badge/Google_Workspace-4285F4?style=for-the-badge) ![Power BI](https://img.shields.io/badge/Power_BI-C28F00?style=for-the-badge) ![Canva](https://img.shields.io/badge/Canva-00A6AC?style=for-the-badge) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white) ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
 
 > 📌 **Praxiserfahrung:** Huawei und Yapı Kredi Teknoloji
 
