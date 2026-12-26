@@ -6,7 +6,7 @@
 <h1>👋 Hi, I am Barış Kaplan</h1>
 
 <b>Artificial Intelligence (AI) and Machine Learning (ML) Engineer</b><br>
-<b>Master of Science (M.Sc.) student in Data Science at Hamburg University of Technology (TUHH)</b>
+<b>Master of Science (M.Sc.) student in Data Science at Hamburg University of Technology (Technische Universität Hamburg, TUHH)</b>
 
 <i>I turn ideas into working AI solutions and help people use them with confidence.</i>
 
@@ -87,7 +87,7 @@ My main areas are generative AI, Large Language Models (LLMs), AI agents, docume
 
 | | |
 |---|---|
-| **University** | Hamburg University of Technology (TUHH) |
+| **University** | Hamburg University of Technology (Technische Universität Hamburg, TUHH) |
 | **Degree program** | Master of Science (M.Sc.) in Data Science |
 | **Student status** | Enrolled full-time and on-site |
 | **Current semester** | 3rd semester (winter semester 2026/2027) |
@@ -187,7 +187,7 @@ More projects: [Natural Language Processing (NLP) notebooks](https://github.com/
 
 ## 🎓 Education
 
-- **Master of Science (M.Sc.) in Data Science**, Hamburg University of Technology | 2025 – 2028, currently in the 3rd semester
+- **Master of Science (M.Sc.) in Data Science**, Hamburg University of Technology (Technische Universität Hamburg, TUHH) | 2025 – 2028, currently in the 3rd semester
 - **Double major**, Koç University, Istanbul | 2018 – 2023
 
 | Degree | Grade Point Average (GPA) |
@@ -303,7 +303,7 @@ I create reports and presentations, plan tasks and document results so that ever
 <h1>👋 Hallo, ich bin Barış Kaplan</h1>
 
 <b>Ingenieur für Künstliche Intelligenz (KI) und Maschinelles Lernen (ML)</b><br>
-<b>Student im Master of Science (M.Sc.) Data Science an der Technischen Universität Hamburg (TUHH)</b>
+<b>Student im Master of Science (M.Sc.) Data Science an der Technischen Universität Hamburg (Hamburg University of Technology, TUHH)</b>
 
 <i>Ich mache aus Ideen funktionierende KI-Lösungen und helfe Menschen, sie sicher zu nutzen.</i>
 
@@ -384,7 +384,7 @@ Meine Schwerpunkte sind generative KI, große Sprachmodelle (Large Language Mode
 
 | | |
 |---|---|
-| **Universität** | Technische Universität Hamburg (TUHH) |
+| **Universität** | Technische Universität Hamburg (Hamburg University of Technology, TUHH) |
 | **Studiengang** | Master of Science (M.Sc.) in Data Science |
 | **Studienstatus** | Immatrikuliert, Vollzeit- und Präsenzstudium |
 | **Aktuelles Semester** | 3. Semester (Wintersemester 2026/2027) |
@@ -484,7 +484,7 @@ Weitere Projekte: [Notebooks zu Natural Language Processing (NLP)](https://githu
 
 ## 🎓 Ausbildung
 
-- **Master of Science (M.Sc.) in Data Science**, Technische Universität Hamburg (TUHH) | 2025 – 2028, aktuell im 3. Semester
+- **Master of Science (M.Sc.) in Data Science**, Technische Universität Hamburg (Hamburg University of Technology, TUHH) | 2025 – 2028, aktuell im 3. Semester
 - **Doppelstudium**, Koç University, Istanbul | 2018 – 2023
 
 | Abschluss | Notendurchschnitt (GPA, 4,00 ist die Bestnote) |
