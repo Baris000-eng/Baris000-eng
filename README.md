@@ -73,14 +73,14 @@ My main areas are generative AI, Large Language Models (LLMs), AI agents, docume
 |---|---|
 | **Place of residence** | 21073 Hamburg (Harburg), Germany |
 | **Preferred working location** | Hamburg |
-| **Other possible working locations** | Kiel, Lübeck, Schwerin, Bremen, Hannover and Berlin |
+| **Other possible working locations** | Kiel, Lübeck, Lünerburg, Bremen, Stade, Buxtehude, Uelzen, Neumünster, Schwerin, Hannover and Berlin |
 
 ### 🏢 5. Working Modes
 
 | Working location | On-site | Hybrid | Remote |
 |---|:---:|:---:|:---:|
 | **Hamburg** | ✅ | ✅ | ✅ |
-| **Kiel, Lübeck, Schwerin, Bremen, Hannover** | ✅ | ✅ | ✅ |
+| **Kiel, Lübeck, Bremen, Lüneburg, Stade, Buxtehude, Uelzen, Neumünster, Schwerin, Hannover** | ✅ | ✅ | ✅ |
 | **Berlin** | ❌ | ❌ | ✅ with occasional office visits |
 
 ### 🎓 6. Current Studies
